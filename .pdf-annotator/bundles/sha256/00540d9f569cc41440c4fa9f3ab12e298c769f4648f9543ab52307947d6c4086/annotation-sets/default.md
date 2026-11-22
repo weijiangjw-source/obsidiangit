@@ -7,6 +7,8 @@ pdf: "library/自我升级第一原理 (麥可.傑維斯博士(Michael Gervais e
 
 <!-- Managed by PDF Annotator. The ```json block at the bottom is the source of truth; the list above is for reading. Editing the prose is safe; keep the json block intact. -->
 
+- **p.4** 🟨 _(tag)_ — Page note ^05402eae
+
 - **p.5** 🟨 — <mark style="background-color: #FBF719;">雷古拉在她对自己与别人对她的评价之间挣扎。其实，我们都曾以不同的形式，经历 过雷古拉的困境。我们究竟要追随自己内心的指令，还是要顺从社会的规范与期待？ 换个说法，让雷古拉饱受折磨的，是「他人意见恐惧」（fear of people’s opinions, FOPO），而这种恐惧让她差点失去追逐梦想的最后一次机会。</mark> ^5231ce25
   - 📝 这段哈的意思是不是就是没有任何形式的内容
 
@@ -329,6 +331,23 @@ pdf: "library/自我升级第一原理 (麥可.傑維斯博士(Michael Gervais e
       "source": "manual",
       "marginSide": "auto",
       "isPinned": false,
+      "setId": "default"
+    },
+    {
+      "id": "05402eae",
+      "type": "tag",
+      "page": 3,
+      "color": "#FBF719",
+      "tagColor": "#FBF719",
+      "tagX": 73.88838475499092,
+      "tagY": 65.49789621318372,
+      "text": "",
+      "note": "",
+      "rects": [],
+      "created": "2026-11-22T14:29:45.242Z",
+      "source": "manual",
+      "marginSide": "auto",
+      "isPinned": true,
       "setId": "default"
     }
   ]

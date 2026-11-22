@@ -7,10 +7,14 @@ pdf: "library/自我升级第一原理 (麥可.傑維斯博士(Michael Gervais e
 
 <!-- Managed by PDF Annotator. The ```json block at the bottom is the source of truth; the list above is for reading. Editing the prose is safe; keep the json block intact. -->
 
+- **p.4** 🟨 _(tag)_ — Page note ^05402eae
+
 - **p.5** 🟨 — <mark style="background-color: #FBF719;">雷古拉在她对自己与别人对她的评价之间挣扎。其实，我们都曾以不同的形式，经历 过雷古拉的困境。我们究竟要追随自己内心的指令，还是要顺从社会的规范与期待？ 换个说法，让雷古拉饱受折磨的，是「他人意见恐惧」（fear of people’s opinions, FOPO），而这种恐惧让她差点失去追逐梦想的最后一次机会。</mark> ^5231ce25
   - 📝 这段哈的意思是不是就是没有任何形式的内容
 
 - **p.6** 🟪 — <mark style="background-color: rgba(255, 76, 174, 0.46);">然而，假如我们不加以留意，FOPO 有可能会占据我们的脑海，一点一滴侵蚀毒害我 们。我们不再聚焦自己的想法和感觉，而是开始执着于别人的想法和意见，无论是别人说 出口的，还是我们察觉到的，而这种执着可能会影响我们的决定和行动，以及我们的生活。 想想雷古拉的例子。假如她让自己的负面想法（她对他人意见的恐惧）主宰自己，她 就会失去最后一次机会，去做她一生受的训练所要做的事</mark> ^c76aad8b
+
+- **p.7** 🟪 — <mark style="background-color: rgba(255, 76, 174, 0.46);">重点是：假如你愈来愈不留意你的构成要素（你的才能、信念与价值观），而开始迎 合别人对你的看法，你将大大限制自己的潜能，以及追求卓越的机会。</mark> ^2b54a56e
 
 
 ```json
@@ -291,6 +295,56 @@ pdf: "library/自我升级第一原理 (麥可.傑維斯博士(Michael Gervais e
         }
       ],
       "created": "2026-09-08T16:22:42.301Z",
+      "source": "manual",
+      "marginSide": "auto",
+      "isPinned": false,
+      "setId": "default"
+    },
+    {
+      "id": "2b54a56e",
+      "type": "highlight",
+      "page": 6,
+      "color": "rgba(255, 76, 174, 0.46)",
+      "style": "highlight",
+      "text": "重点是：假如你愈来愈不留意你的构成要素（你的才能、信念与价值观），而开始迎\n合别人对你的看法，你将大大限制自己的潜能，以及追求卓越的机会。",
+      "rects": [
+        {
+          "x1": 96.02111289381564,
+          "y1": 592.3038773669973,
+          "x2": 540.0235674044633,
+          "y2": 575.5211902614968
+        },
+        {
+          "x1": 71.96980746791132,
+          "y1": 569.372745716862,
+          "x2": 443.9733824045544,
+          "y2": 557.3715622182146
+        },
+        {
+          "x1": 71.96980746791132,
+          "y1": 571.8722948602344,
+          "x2": 443.9733824045544,
+          "y2": 555.0896077547341
+        }
+      ],
+      "created": "2026-09-08T16:23:35.019Z",
+      "source": "manual",
+      "marginSide": "auto",
+      "isPinned": false,
+      "setId": "default"
+    },
+    {
+      "id": "05402eae",
+      "type": "tag",
+      "page": 3,
+      "color": "#FBF719",
+      "tagColor": "#FBF719",
+      "tagX": 73.88838475499092,
+      "tagY": 65.49789621318372,
+      "text": "",
+      "note": "",
+      "rects": [],
+      "created": "2026-11-22T14:29:45.242Z",
       "source": "manual",
       "marginSide": "auto",
       "isPinned": false,

@@ -201,3 +201,45 @@ docker compose up -d
 1.  **极度吃内存**：沙盒运行时，Docker Desktop 会占用大量内存。如果你平时主要在画布上拖拽节点，不需要 AI 跑代码，强烈建议执行 `docker compose stop sandbox-runner-1 sandbox-api` 把沙盒停掉。需要用时再 `start`，能极大减轻 Mac 的负担。
 2.  **网络隔离大坑**：n8n 运行在容器内，**绝对不要**在沙盒或 HTTP 请求中填 `127.0.0.1` 或 `localhost`。访问 Mac 宿主机必须用 `host.docker.internal`，访问内部容器必须用容器名（如 `sandbox-api`）。
 3.  **文件映射防抖**：由于 Mac 的 Docker 文件系统事件有时会丢失，在 n8n 的 `Local File Trigger` 节点中，建议在 Options 里开启 **`Use Polling`**，防止监听不到 Claude Code 生成的剧本文件。
+
+
+## 六、更新命令：
+
+
+### 一、 当前配置核对
+
+1. **数据与素材挂载已经就位**
+    
+    - `/Users/eric/projects/n8n_data` → `/home/node/.n8n`（持久化 n8n 数据、配置和凭据）
+        
+    - `/Users/eric/short-drama-project/generated_frames` → `/data/generated_frames`（你已经把漫剧生成帧目录挂进来了，容器里直接读写 `/data/generated_frames` 就能和本机同步）
+        
+2. **镜像版本写法细节**
+    
+    - `n8n` 用的是 `n8nio/n8n`（默认拉取 `latest`），而 `sandbox-api` 和 `sandbox-runner-1` 明确锁死了 `1.13.0`（环境变量里也写了 `N8N_SANDBOX_VERSION: 1.13.0`）。
+        
+    - 直接执行 `docker compose pull` 时，它会尝试拉取各服务对应的镜像（`latest` 会拉取最新 tag，已固定 `1.13.0` 的镜像会检查该版本）。如果以后想把 sandbox 版本一起升到更新的版本，需要同步修改 `docker-compose.yml` 或 `.env` 里的对应版本号后再拉取重建。
+        
+3. **安全小提醒**
+    
+    - 你贴出来的 `docker compose config` 里包含 Token 和 API Key，日常贴日志或截图分享时记得顺手打码，避免泄露。
+        
+
+### 二、 现在怎么更新？
+
+直接在 `/Users/eric/projects/n8n-config` 目录下执行：
+
+```bash
+cd /Users/eric/projects/n8n-config
+docker compose pull
+docker compose up -d
+```
+
+更新完成后，可以用下面这条命令看一眼容器状态和主服务日志，确认启动正常：
+
+```bash
+docker compose ps
+docker compose logs --tail=50 n8n
+```
+
+这套环境现在已经挂好了漫剧帧目录也有沙盒组件，你打算先在里面搭哪个小流程来练手——是先测一下读写 `/data/generated_frames` 目录，还是先做一条定时热点/选题抓取流？

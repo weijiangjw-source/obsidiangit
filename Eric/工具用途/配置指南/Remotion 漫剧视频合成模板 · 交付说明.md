@@ -157,3 +157,88 @@ npx remotion render src/index.ts DramaHorizontal out/DramaHorizontal.mp4
 
 - [x] 将 MCP 配置导入 Toonflow 桌面端 ✅ 2026-11-25
 - [ ] 渲染一次 `DramaHorizontal` 确认横屏效果
+
+
+## 更新 · 2026-11-25 晚：本机素材路径 + VoiceStudio 配音接入
+
+### 一、render_video 支持本机路径（v1.1.0）
+
+素材不用再复制进 `public/`，Toonflow 直接传项目文件夹里的路径即可渲染。
+
+**新签名**：`render_video(compId, outputPath, timeline?, projectDir?)`
+
+**Toonflow 工作区**：`/Users/eric/toonflow-workspace`。新建项目时把位置选到这里，不要用默认的 `/Applications/toonflow.app/Contents/MacOS`（升级或重装时可能被清掉）。可用环境变量 `TOONFLOW_WORKSPACE` 改成别的目录。
+
+**路径写法**（`shots[].src`、`shots[].audio.src`、`bgm.src` 通用）：
+
+|写法|例子|解析到|
+|---|---|---|
+|项目名 + 相对路径|`projectDir: "第一集"`，`src: "分镜/S01.png"`|`~/toonflow-workspace/第一集/分镜/S01.png`|
+|本机绝对路径|`/Users/eric/toonflow-workspace/第一集/视频/v1.mp4`|原样使用|
+|`~` 开头|`~/toonflow-workspace/第一集/配音/01.wav`|展开为用户目录|
+|http(s) 链接|`https://…/a.png`|原样使用|
+|旧写法（不写 `projectDir`）|`media/shot01.png`|项目 `public/` 下，与之前一致|
+
+- `projectDir` 可作为参数传入，也可写在 `timeline.json` 顶层；参数优先。可写绝对路径，或工作区下的项目文件夹名。
+- 文件名含中文、空格均可。
+- 渲染前会先检查所有素材，缺文件时直接报错并列出是哪个镜头、哪个文件，不会去别处找。
+
+**实现方式**：渲染前把本机素材硬链接到 `public/_ext/<渲染ID>/`（同一磁盘不额外占空间，跨盘时改为复制），渲染结束自动删除；服务启动时也会清理异常退出遗留的文件。`public/_ext` 已加入 `.gitignore`。
+
+> 起初用软链接，但 Remotion 打包时不跟随软链接，渲染报 404，所以改成硬链接。
+
+**示例**：
+
+```json
+{
+  "projectDir": "第一集",
+  "fps": 30,
+  "shots": [
+    {
+      "id": "EP001-01",
+      "type": "image",
+      "src": "分镜/S01.png",
+      "kenBurns": "推近",
+      "audio": { "src": "配音/01.wav", "offset": 0.2 },
+      "speaker": "旁白",
+      "dialogue": "三年前，她被赶出了沈家大门。"
+    }
+  ]
+}
+```
+
+**改完需要**：在 Toonflow 里重启 `remotion-drama` MCP，新参数才会生效。
+
+### 二、VoiceStudio 配音接入
+
+**分工**：VoiceStudio 已接入 Toonflow，配音由 Toonflow 调用生成；Remotion 只读音频文件，不负责配音，模板无需改动。
+
+**接口信息**（本机无需密钥；远程调用需后端 API 密钥）：
+
+- 基础地址：`http://127.0.0.1:3900/v1`（兼容 OpenAI）
+- 配音：`POST /v1/audio/speech`，参数 `model`（如 `tts-1`）、`voice`（如 `default`）、`input`、`response_format`（如 `wav`）
+- 转写：`POST /v1/audio/transcriptions`，`model=whisper-1`
+- 其他：`GET /v1/models`、`GET /v1/audio/voices`、`GET /health`、`/docs`（接口文档）
+- MCP 地址：`http://127.0.0.1:3900/mcp/`，请求头 `X-OmniVoice-Client-Id` 区分调用方，可在 VoiceStudio 设置里给每个客户端分配专属音色
+
+**测试环境**：VoiceStudio 0.5.8，Apple Silicon（MPS）加速，当前引擎 omnivoice。可选配音引擎还有 `kittentts`、`mlx-audio`；自定义音色 `Demo Voice`、`The Neighbor`。
+
+**测试结果**：
+
+- 配音输出 wav，24kHz 单声道 16bit。首句 145 秒（模型首次加载），之后约 1 秒一句。
+- 用真实配音加 `项目测试` 的分镜图和视频，渲染了竖屏、横屏两条样片，各 5.1 秒，渲染约 4 秒；音量平均 -16.3 dB、峰值 -1.9 dB，无破音；字幕时间与配音对得上。
+    - `~/toonflow-workspace/_render-test/成片-voicestudio-DramaVertical.mp4`
+    - `~/toonflow-workspace/_render-test/成片-voicestudio-DramaHorizontal.mp4`
+- 转写接口支持 `response_format=verbose_json` 加 `timestamp_granularities[]=word`，能返回每个字的起止时间。
+
+**注意事项**：
+
+1. **模型许可**：首次使用要在 VoiceStudio 的 Model Catalogue 里接受许可，否则配音请求返回 403。`k2-fsa/OmniVoice` 为 **CC-BY-NC（仅限非商业）**，`higgs-audio-v2-tokenizer` 未写明许可。漫剧若要商用变现，需换引擎或另行确认授权。
+2. **首次配音较慢**：模型加载约 2–3 分钟，Toonflow 第一次配音慢不是卡死。
+3. **转写文字不能直接当字幕**：输出为繁体（「趕」「瀋家大門」），「她」识别成「他」，且没有标点。以后做精确对齐时，字幕文字仍用剧本台词，只借用转写的时间点。
+
+### 三、后续
+
+- 当前字幕按配音时长分配，效果可用，暂不接转写精确对齐；制作中遇到长句、多停顿对不准时再加。
+- 测试文件夹 `~/toonflow-workspace/_render-test` 暂时保留。
+- 以上改动仍未提交 git。

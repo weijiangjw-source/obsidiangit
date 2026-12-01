@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "entries": {
+    "4979f9e6": {
+      "hash": "4979f9e6",
+      "content": [
+        {
+          "type": "text",
+          "text": "## Mentioned Vault Files (outline only)\n- `Eric/公众号文章/品味流溢/你赖以生存的并非能力，而是一道正在被AI抹平的缝.md`\n  - Properties:\n    - `title`: `你赖以生存的并非能力，而是一道正在被AI抹平的缝`\n    - `created`: `2026-10-30 21:59`\n    - `modified`: `2026-10-30 21:59`\n    - `publish_channel`: `公众号`\n    - `is_modified`: `true`\n    - `tags`: `[]`\n    - `references`: `https://app.notion.com/p/jiangweii/AI-39f7d11d97dd800da33ae358e126442c?source=copy_link`\n    - `publish_status`: `true`\n    - `备注`: `图文同步发表至镜鉴野望`\n  - L15 ## 你以为在卷知识，其实在演旧戏\n  - L32 ## 被AI吞掉的，是你吃饭的缝\n  - L58 ## AI让一切都能，你得选值得的\n  - L89 ## AI时代淘汰的，是不敢押注的人\n\nThis section provides only paths and outlines. Use file tools only if you need the full contents or a specific line range.\n\n\n读取Eric/提示词/通用提示/文章结构化提示词.md这个提示词执行任务，这个任务结束后，再读取Eric/提示词/品味流溢/自由标题提示词.md这个提示词执行任务\n\n"
+        }
+      ],
+      "createdAt": 1796135104975,
+      "updatedAt": 1796135104975
+    }
+  }
+}

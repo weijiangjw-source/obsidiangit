@@ -138,7 +138,7 @@
       "wslDistroOverridesByHost": {}
     },
     "codex": {
-      "enabled": true,
+      "enabled": false,
       "safeMode": "read-only",
       "cliPath": "",
       "cliPathsByHost": {},

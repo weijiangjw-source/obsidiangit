@@ -4,8 +4,8 @@
     "claude-code": [
       {
         "id": "default",
-        "label": "omlx/gpt-oss-20b-MXFP4-Q8[1m]",
-        "description": "Use the default model (currently omlx/gpt-oss-20b-MXFP4-Q8[1m]) · $5/$25 per Mtok",
+        "label": "workbuddy/deepseek-v4.1-flash[1m]",
+        "description": "Use the default model (currently DeepSeek-V4.1-Flash · WorkBuddy)",
         "reasoningEfforts": [
           {
             "id": "low"
@@ -27,8 +27,31 @@
       },
       {
         "id": "opus",
-        "label": "omlx/gpt-oss-20b-MXFP4-Q8",
-        "description": "Custom Opus model",
+        "label": "workbuddy/deepseek-v4.1-flash[1m]",
+        "description": "Custom Opus model (1M context)",
+        "reasoningEfforts": [
+          {
+            "id": "low"
+          },
+          {
+            "id": "medium"
+          },
+          {
+            "id": "high"
+          },
+          {
+            "id": "xhigh"
+          },
+          {
+            "id": "max"
+          }
+        ],
+        "isDefault": false
+      },
+      {
+        "id": "fable",
+        "label": "Fable",
+        "description": "Fable 5.1 · Most capable for your hardest and longest-running tasks · $10/$50 per Mtok",
         "reasoningEfforts": [
           {
             "id": "low"
@@ -50,8 +73,8 @@
       },
       {
         "id": "sonnet",
-        "label": "omlx/gpt-oss-20b-MXFP4-Q8",
-        "description": "Custom Sonnet model",
+        "label": "workbuddy/deepseek-v4.1-flash[1m]",
+        "description": "Custom Sonnet model (1M context)",
         "reasoningEfforts": [
           {
             "id": "low"
@@ -73,8 +96,445 @@
       },
       {
         "id": "haiku",
-        "label": "omlx/gpt-oss-20b-MXFP4-Q8",
+        "label": "workbuddy/deepseek-v4.1-flash[1m]",
         "description": "Custom Haiku model",
+        "reasoningEfforts": [
+          {
+            "id": "low"
+          },
+          {
+            "id": "medium"
+          },
+          {
+            "id": "high"
+          },
+          {
+            "id": "xhigh"
+          },
+          {
+            "id": "max"
+          }
+        ],
+        "isDefault": false
+      },
+      {
+        "id": "auto/deepseek-v4.1-flash[1m]",
+        "label": "DeepSeek V4.1 Flash · routing group",
+        "description": "via magpie",
+        "reasoningEfforts": [
+          {
+            "id": "low"
+          },
+          {
+            "id": "medium"
+          },
+          {
+            "id": "high"
+          },
+          {
+            "id": "xhigh"
+          },
+          {
+            "id": "max"
+          }
+        ],
+        "isDefault": false
+      },
+      {
+        "id": "auto/glm-5.3[1m]",
+        "label": "GLM-5.3 · routing group",
+        "description": "via magpie",
+        "reasoningEfforts": [
+          {
+            "id": "low"
+          },
+          {
+            "id": "medium"
+          },
+          {
+            "id": "high"
+          },
+          {
+            "id": "xhigh"
+          },
+          {
+            "id": "max"
+          }
+        ],
+        "isDefault": false
+      },
+      {
+        "id": "auto/glm-5.3-flash[1m]",
+        "label": "GLM-5.3-Flash · routing group",
+        "description": "via magpie",
+        "reasoningEfforts": [
+          {
+            "id": "low"
+          },
+          {
+            "id": "medium"
+          },
+          {
+            "id": "high"
+          },
+          {
+            "id": "xhigh"
+          },
+          {
+            "id": "max"
+          }
+        ],
+        "isDefault": false
+      },
+      {
+        "id": "auto/hy4flash-free",
+        "label": "Hy4 flash (FREE) · routing group",
+        "description": "via magpie",
+        "reasoningEfforts": [
+          {
+            "id": "low"
+          },
+          {
+            "id": "medium"
+          },
+          {
+            "id": "high"
+          },
+          {
+            "id": "xhigh"
+          },
+          {
+            "id": "max"
+          }
+        ],
+        "isDefault": false
+      },
+      {
+        "id": "workbuddy/hy4flash-free",
+        "label": "Hy4 flash · WorkBuddy",
+        "description": "枭云 · via magpie",
+        "reasoningEfforts": [
+          {
+            "id": "low"
+          },
+          {
+            "id": "medium"
+          },
+          {
+            "id": "high"
+          },
+          {
+            "id": "xhigh"
+          },
+          {
+            "id": "max"
+          }
+        ],
+        "isDefault": false
+      },
+      {
+        "id": "workbuddy/deepseek-v4.1-flash[1m]",
+        "label": "DeepSeek-V4.1-Flash · WorkBuddy",
+        "description": "枭云 · via magpie",
+        "reasoningEfforts": [
+          {
+            "id": "low"
+          },
+          {
+            "id": "medium"
+          },
+          {
+            "id": "high"
+          },
+          {
+            "id": "xhigh"
+          },
+          {
+            "id": "max"
+          }
+        ],
+        "isDefault": false
+      },
+      {
+        "id": "workbuddy/glm-5.3[1m]",
+        "label": "GLM-5.3 · WorkBuddy",
+        "description": "枭云 · via magpie",
+        "reasoningEfforts": [
+          {
+            "id": "low"
+          },
+          {
+            "id": "medium"
+          },
+          {
+            "id": "high"
+          },
+          {
+            "id": "xhigh"
+          },
+          {
+            "id": "max"
+          }
+        ],
+        "isDefault": false
+      },
+      {
+        "id": "workbuddy/glm-5.3-flash[1m]",
+        "label": "GLM-5.3-Flash · WorkBuddy",
+        "description": "枭云 · via magpie",
+        "reasoningEfforts": [
+          {
+            "id": "low"
+          },
+          {
+            "id": "medium"
+          },
+          {
+            "id": "high"
+          },
+          {
+            "id": "xhigh"
+          },
+          {
+            "id": "max"
+          }
+        ],
+        "isDefault": false
+      },
+      {
+        "id": "workbuddy/deepseek-v4-pro[1m]",
+        "label": "DeepSeek-V4-Pro · WorkBuddy",
+        "description": "枭云 · via magpie",
+        "reasoningEfforts": [
+          {
+            "id": "low"
+          },
+          {
+            "id": "medium"
+          },
+          {
+            "id": "high"
+          },
+          {
+            "id": "xhigh"
+          },
+          {
+            "id": "max"
+          }
+        ],
+        "isDefault": false
+      },
+      {
+        "id": "zcode/GLM-5.4[1m]",
+        "label": "GLM-5.4 · ZCode",
+        "description": "via magpie",
+        "reasoningEfforts": [
+          {
+            "id": "low"
+          },
+          {
+            "id": "medium"
+          },
+          {
+            "id": "high"
+          },
+          {
+            "id": "xhigh"
+          },
+          {
+            "id": "max"
+          }
+        ],
+        "isDefault": false
+      },
+      {
+        "id": "zcode/GLM-5.3-Flash[1m]",
+        "label": "GLM-5.3-Flash · ZCode",
+        "description": "via magpie",
+        "reasoningEfforts": [
+          {
+            "id": "low"
+          },
+          {
+            "id": "medium"
+          },
+          {
+            "id": "high"
+          },
+          {
+            "id": "xhigh"
+          },
+          {
+            "id": "max"
+          }
+        ],
+        "isDefault": false
+      },
+      {
+        "id": "zcode/GLM-5.2[1m]",
+        "label": "GLM-5.2 · ZCode",
+        "description": "via magpie",
+        "reasoningEfforts": [
+          {
+            "id": "low"
+          },
+          {
+            "id": "medium"
+          },
+          {
+            "id": "high"
+          },
+          {
+            "id": "xhigh"
+          },
+          {
+            "id": "max"
+          }
+        ],
+        "isDefault": false
+      },
+      {
+        "id": "zcode/GLM-5-Turbo",
+        "label": "GLM-5-Turbo · ZCode",
+        "description": "via magpie",
+        "reasoningEfforts": [
+          {
+            "id": "low"
+          },
+          {
+            "id": "medium"
+          },
+          {
+            "id": "high"
+          },
+          {
+            "id": "xhigh"
+          },
+          {
+            "id": "max"
+          }
+        ],
+        "isDefault": false
+      },
+      {
+        "id": "autoclaw-cn/zaicoding_glm-5.3",
+        "label": "GLM-5.3 · AutoClaw 国内 (Zhipu)",
+        "description": "186****9635 · via magpie",
+        "reasoningEfforts": [
+          {
+            "id": "low"
+          },
+          {
+            "id": "medium"
+          },
+          {
+            "id": "high"
+          },
+          {
+            "id": "xhigh"
+          },
+          {
+            "id": "max"
+          }
+        ],
+        "isDefault": false
+      },
+      {
+        "id": "autoclaw-cn/zai_glm-5.3-flash",
+        "label": "GLM-5.3-Flash · AutoClaw 国内 (Zhipu)",
+        "description": "186****9635 · via magpie",
+        "reasoningEfforts": [
+          {
+            "id": "low"
+          },
+          {
+            "id": "medium"
+          },
+          {
+            "id": "high"
+          },
+          {
+            "id": "xhigh"
+          },
+          {
+            "id": "max"
+          }
+        ],
+        "isDefault": false
+      },
+      {
+        "id": "aws-quick/balanced[1m]",
+        "label": "balanced · AWS Quick",
+        "description": "API key …ocal · via magpie",
+        "reasoningEfforts": [
+          {
+            "id": "low"
+          },
+          {
+            "id": "medium"
+          },
+          {
+            "id": "high"
+          },
+          {
+            "id": "xhigh"
+          },
+          {
+            "id": "max"
+          }
+        ],
+        "isDefault": false
+      },
+      {
+        "id": "aws-quick/smart[1m]",
+        "label": "smart · AWS Quick",
+        "description": "API key …ocal · via magpie",
+        "reasoningEfforts": [
+          {
+            "id": "low"
+          },
+          {
+            "id": "medium"
+          },
+          {
+            "id": "high"
+          },
+          {
+            "id": "xhigh"
+          },
+          {
+            "id": "max"
+          }
+        ],
+        "isDefault": false
+      },
+      {
+        "id": "aws-quick/advanced[1m]",
+        "label": "advanced · AWS Quick",
+        "description": "API key …ocal · via magpie",
+        "reasoningEfforts": [
+          {
+            "id": "low"
+          },
+          {
+            "id": "medium"
+          },
+          {
+            "id": "high"
+          },
+          {
+            "id": "xhigh"
+          },
+          {
+            "id": "max"
+          }
+        ],
+        "isDefault": false
+      },
+      {
+        "id": "aws-quick/fast[1m]",
+        "label": "fast · AWS Quick",
+        "description": "API key …ocal · via magpie",
         "reasoningEfforts": [
           {
             "id": "low"

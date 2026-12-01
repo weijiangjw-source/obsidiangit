@@ -170,5 +170,21 @@
     "schemaVersion": 1,
     "isPinned": false,
     "origin": "user"
+  },
+  {
+    "id": "1e2d7756-6758-4633-8c70-dab9405f4c86",
+    "title": "按提示词执行两篇文章任务",
+    "updatedAt": 1796135273867,
+    "schemaVersion": 1,
+    "isPinned": false,
+    "origin": "user"
+  },
+  {
+    "id": "e612c9a6-3f43-4a4d-9fec-c4c18ce0e929",
+    "title": "AI时代判断力价值",
+    "updatedAt": 1796136421937,
+    "schemaVersion": 1,
+    "isPinned": false,
+    "origin": "user"
   }
 ]

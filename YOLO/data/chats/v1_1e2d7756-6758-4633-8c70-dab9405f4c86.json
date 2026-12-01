@@ -1,0 +1,374 @@
+{
+  "id": "1e2d7756-6758-4633-8c70-dab9405f4c86",
+  "title": "按提示词执行两篇文章任务",
+  "messages": [
+    {
+      "role": "user",
+      "content": {
+        "root": {
+          "children": [
+            {
+              "children": [
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "读取Eric/提示词/通用提示/文章结构化提示词.md这个提示词执行任务，这个任务结束后，再读取Eric/提示词/品味流溢/自由标题提示词.md这个提示词执行任务",
+                  "type": "text",
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "format": "",
+              "indent": 0,
+              "type": "paragraph",
+              "version": 1,
+              "textFormat": 0,
+              "textStyle": ""
+            }
+          ],
+          "direction": "ltr",
+          "format": "",
+          "indent": 0,
+          "type": "root",
+          "version": 1
+        }
+      },
+      "promptContent": null,
+      "snapshotRef": {
+        "hash": "4979f9e6"
+      },
+      "id": "fadcbdfb-2df1-41b9-ac47-5d3d3383e150",
+      "mentionables": [
+        {
+          "type": "file",
+          "file": "Eric/公众号文章/品味流溢/你赖以生存的并非能力，而是一道正在被AI抹平的缝.md"
+        }
+      ],
+      "selectedSkills": [],
+      "selectedModelIds": [],
+      "reasoningLevel": "off",
+      "timeContext": "2026-12-01 22:25 (Tuesday)",
+      "injectedContext": [
+        {
+          "type": "text",
+          "text": "# Current Context (auto-attached, content NOT included)\nThe user is currently viewing this file. Use an available file-reading tool if you need its content.\n\nFile: Eric/提示词/品味流溢/自由标题提示词.md\nTotal: 70 lines\nVisible: lines 29-70\nCursor: line 70\n\n"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "reasoning": "The user wants me to:\n1. First read `Eric/提示词/通用提示/文章结构化提示词.md` and execute the task according to that prompt\n2. After that task is done, read `Eric/提示词/品味流溢/自由标题提示词.md` and execute that task\n\nLet me read both files first to understand what tasks they describe. Actually, the instruction says to execute the first task, then read the second. But to plan, I should read the first prompt. Let me read the first prompt file first.\n\nActually, let me read both prompts at once to understand the workflow, since they're both mentioned. But the instruction says to read the second one after finishing the first task. Reading both upfront is fine for planning, but let me follow instructions — read the first, execute, then read the second. Actually, reading both at once doesn't harm; but the task execution order matters. Let me read the first prompt first.\n\nAlso the mentioned file is `Eric/公众号文章/品味流溢/你赖以生存的并非能力，而是一道正在被AI抹平的缝.md` which is likely the target article. The current context shows the user is viewing the 自由标题提示词.md file.\n\nLet me start by reading the first prompt.",
+      "toolCallRequests": [
+        {
+          "id": "call_ce5cefab8f13477296bbcd8e",
+          "name": "yolo_local__fs_read",
+          "arguments": {
+            "kind": "complete",
+            "value": {
+              "paths": [
+                "Eric/提示词/通用提示/文章结构化提示词.md"
+              ]
+            },
+            "rawText": "{\"paths\":[\"Eric/提示词/通用提示/文章结构化提示词.md\"]}"
+          }
+        }
+      ],
+      "id": "dbcd2810-b921-46bc-bf8a-65265d37a1d1",
+      "metadata": {
+        "model": {
+          "providerId": "Magpie",
+          "id": "autoclaw-cn/zai_glm-5.3-flash",
+          "model": "autoclaw-cn/zai_glm-5.3-flash",
+          "name": "autoclaw-cn/zai_glm-5.3-flash",
+          "reasoningType": "none",
+          "temperature": 1,
+          "maxContextTokens": 403584,
+          "modalities": [
+            "text"
+          ],
+          "builtinToolProvider": "none",
+          "builtinTools": {
+            "gpt": {
+              "webSearch": {
+                "enabled": false
+              }
+            },
+            "openrouter": {
+              "webSearch": {
+                "enabled": false
+              }
+            },
+            "grok": {
+              "webSearch": {
+                "enabled": false
+              }
+            },
+            "gemini": {
+              "webSearch": {
+                "enabled": false
+              },
+              "urlContext": {
+                "enabled": false
+              }
+            },
+            "deepseek": {
+              "webSearch": {
+                "enabled": false
+              }
+            }
+          }
+        },
+        "usage": {
+          "prompt_tokens": 5086,
+          "completion_tokens": 293,
+          "total_tokens": 5379
+        },
+        "durationMs": 9925,
+        "generationState": "completed",
+        "branchConversationId": "1e2d7756-6758-4633-8c70-dab9405f4c86",
+        "branchModelId": "autoclaw-cn/zai_glm-5.3-flash",
+        "branchLabel": "autoclaw-cn/zai_glm-5.3-flash",
+        "reasoningDurationMs": 9866
+      }
+    },
+    {
+      "role": "tool",
+      "toolCalls": [
+        {
+          "request": {
+            "id": "call_ce5cefab8f13477296bbcd8e",
+            "name": "yolo_local__fs_read",
+            "arguments": {
+              "kind": "complete",
+              "value": {
+                "paths": [
+                  "Eric/提示词/通用提示/文章结构化提示词.md"
+                ]
+              },
+              "rawText": "{\"paths\":[\"Eric/提示词/通用提示/文章结构化提示词.md\"]}"
+            }
+          },
+          "response": {
+            "status": "success",
+            "data": {
+              "type": "text",
+              "text": "{\n  \"toolCallId\": \"call_ce5cefab8f13477296bbcd8e\",\n  \"requestedOperation\": {\n    \"type\": \"full\"\n  },\n  \"results\": [\n    {\n      \"path\": \"Eric/提示词/通用提示/文章结构化提示词.md\",\n      \"ok\": true,\n      \"totalLines\": 4,\n      \"hasMoreBelow\": false,\n      \"nextStartLine\": null,\n      \"content\": \"1|根据上面所有内容，提炼核心要点后将其制作为图文形式，结构清晰，通俗易懂，避免说教。要具有很强的视觉冲击力(在文中可以使用emoji图标进行最佳视觉化呈现，但无需滥用)，重新输出给我并以标准的markdown格式输出，文章内不需要图片/图片描述，已经加粗的重点词或句子无需再加引号，也不需要英文。内容封面（大标题前要匹配合适的emoji图标）要加入核心引言（emoji图标用💡）和关键洞察（emoji图标用👁️）。注意：1.禁止使用代码块<code>形式，可以使用文本块或者表格来展示内容。2、隐喻可以有，但不能过于生硬和偏僻，尽量避开过多隐喻表达。\\n2|\\n3|\\n4|\"\n    }\n  ]\n}",
+              "metadata": {
+                "fsReadOperation": {
+                  "type": "full",
+                  "isPdf": false
+                }
+              }
+            }
+          }
+        }
+      ],
+      "id": "344036e9-c8bf-488b-963f-34837a7dce1f",
+      "metadata": {
+        "branchConversationId": "1e2d7756-6758-4633-8c70-dab9405f4c86",
+        "branchModelId": "autoclaw-cn/zai_glm-5.3-flash",
+        "branchLabel": "autoclaw-cn/zai_glm-5.3-flash"
+      }
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "reasoning": "The user wants me to:\n1. First read `Eric/提示词/通用提示/文章结构化提示词.md` (done) and execute that task — which is to take \"上面所有内容\" (all content above) and distill core points into a 图文形式 (image-text form), structured, easy to understand, avoid preaching, strong visual impact with emojis, output in standard markdown. Content cover (before the big title, with matching emoji) should include core quote (💡) and key insight (👁️).\n\n\"上面所有内容\" — the content above. The mentioned vault file is `Eric/公众号文章/品味流溢/你赖以生存的并非能力，而是一道正在被AI抹平的缝.md`. The user is currently viewing the 自由标题提示词.md file. But the task says: 读取文章结构化提示词.md执行任务，这个任务结束后，再读取自由标题提示词.md执行任务.\n\nSo the \"上面所有内容\" likely refers to the article file mentioned: `Eric/公众号文章/品味流溢/你赖以生存的并非能力，而是一道正在被AI抹平的缝.md`. I need to read that article first.\n\nThen after completing task 1, read `Eric/提示词/品味流溢/自由标题提示词.md` (partially visible, lines 29-70 shown; I have visible content in the auto-attached context? No — the context says content NOT included, only the file outline info. I need to read it fully) and execute that task.\n\nLet me read the article and the second prompt file in parallel.",
+      "toolCallRequests": [
+        {
+          "id": "call_44782040a48f45bfa25f8c03",
+          "name": "yolo_local__fs_read",
+          "arguments": {
+            "kind": "complete",
+            "value": {
+              "paths": [
+                "Eric/公众号文章/品味流溢/你赖以生存的并非能力，而是一道正在被AI抹平的缝.md",
+                "Eric/提示词/品味流溢/自由标题提示词.md"
+              ]
+            },
+            "rawText": "{\"paths\":[\"Eric/公众号文章/品味流溢/你赖以生存的并非能力，而是一道正在被AI抹平的缝.md\", \"Eric/提示词/品味流溢/自由标题提示词.md\"]}"
+          }
+        }
+      ],
+      "id": "9b573747-13ea-45e0-b0e7-88680e6f2146",
+      "metadata": {
+        "model": {
+          "providerId": "Magpie",
+          "id": "autoclaw-cn/zai_glm-5.3-flash",
+          "model": "autoclaw-cn/zai_glm-5.3-flash",
+          "name": "autoclaw-cn/zai_glm-5.3-flash",
+          "reasoningType": "none",
+          "temperature": 1,
+          "maxContextTokens": 403584,
+          "modalities": [
+            "text"
+          ],
+          "builtinToolProvider": "none",
+          "builtinTools": {
+            "gpt": {
+              "webSearch": {
+                "enabled": false
+              }
+            },
+            "openrouter": {
+              "webSearch": {
+                "enabled": false
+              }
+            },
+            "grok": {
+              "webSearch": {
+                "enabled": false
+              }
+            },
+            "gemini": {
+              "webSearch": {
+                "enabled": false
+              },
+              "urlContext": {
+                "enabled": false
+              }
+            },
+            "deepseek": {
+              "webSearch": {
+                "enabled": false
+              }
+            }
+          }
+        },
+        "usage": {
+          "prompt_tokens": 5389,
+          "completion_tokens": 392,
+          "total_tokens": 5781,
+          "cache_read_input_tokens": 5056
+        },
+        "durationMs": 8137,
+        "generationState": "completed",
+        "branchConversationId": "1e2d7756-6758-4633-8c70-dab9405f4c86",
+        "branchModelId": "autoclaw-cn/zai_glm-5.3-flash",
+        "branchLabel": "autoclaw-cn/zai_glm-5.3-flash",
+        "reasoningDurationMs": 8117
+      }
+    },
+    {
+      "role": "tool",
+      "toolCalls": [
+        {
+          "request": {
+            "id": "call_44782040a48f45bfa25f8c03",
+            "name": "yolo_local__fs_read",
+            "arguments": {
+              "kind": "complete",
+              "value": {
+                "paths": [
+                  "Eric/公众号文章/品味流溢/你赖以生存的并非能力，而是一道正在被AI抹平的缝.md",
+                  "Eric/提示词/品味流溢/自由标题提示词.md"
+                ]
+              },
+              "rawText": "{\"paths\":[\"Eric/公众号文章/品味流溢/你赖以生存的并非能力，而是一道正在被AI抹平的缝.md\", \"Eric/提示词/品味流溢/自由标题提示词.md\"]}"
+            }
+          },
+          "response": {
+            "status": "success",
+            "data": {
+              "type": "text",
+              "text": "{\n  \"toolCallId\": \"call_44782040a48f45bfa25f8c03\",\n  \"requestedOperation\": {\n    \"type\": \"full\"\n  },\n  \"results\": [\n    {\n      \"path\": \"Eric/公众号文章/品味流溢/你赖以生存的并非能力，而是一道正在被AI抹平的缝.md\",\n      \"ok\": true,\n      \"totalLines\": 119,\n      \"hasMoreBelow\": false,\n      \"nextStartLine\": null,\n      \"content\": \"1|---\\n2|title: 你赖以生存的并非能力，而是一道正在被AI抹平的缝\\n3|created: 2026-10-30 21:59\\n4|modified: 2026-10-30 21:59\\n5|publish_channel: 公众号\\n6|is_modified: true\\n7|tags: []\\n8|references: https://app.notion.com/p/jiangweii/AI-39f7d11d97dd800da33ae358e126442c?source=copy_link\\n9|publish_status: true\\n10|备注: 图文同步发表至镜鉴野望\\n11|---\\n12|\\n13|当AI包办所有标准答案，现实泥泞里的题，只能你来答\\n14|\\n15|## 你以为在卷知识，其实在演旧戏\\n16|\\n17|\\n18|在当下这个环境下，再加之AI的疯狂席卷，哪哪都是挥之不去的焦灼。\\n19|\\n20|无数高学历的聪明人，还在通宵背诵行业的所谓标准流程，疯狂考取不知道是否有用的资格证书，试图把几十个函数的快捷键刻进肌肉里。在他们的眼里，一直笃信在这个疯狂变局里，只要积攒的知识足够多，就不会被时代一脚踢开。\\n21|\\n22|听上去貌似很合理。过去三十年，确实是这么玩的：谁掌握的知识多、技能越熟练，谁就有饭吃。可问题是这一套脚本，本身就是过去的标准答案。\\n23|\\n24|现在舞台已经换了。\\n25|\\n26|Kevin Kelly 说，AI 最大的价值不是回答问题，而是打开可能性空间。\\n27|\\n28|这句话听着很虚，其实很残酷。意思是：以前你辛辛苦苦攒的那些专业知识差距，正在被 AI 当成训练素材倒进一个大桶里。在那个大桶里，你以为彼此隔得很远的学科，统统变成了可以互相连线的点。\\n29|\\n30|你在这边拼命背题，它那边早就把所有题目压成一块儿了。你还在多学一点就更安全的逻辑里用力，可游戏规则，已经偷换到另外一套上了。\\n31|\\n32|## 被AI吞掉的，是你吃饭的缝\\n33|\\n34|很多人以为，AI 在抢的是工作岗位。其实更准确来说，它在吞的是你一直赖以吃饭的那条缝。\\n35|\\n36|回头想想身边那些混得不错的人：会两门语言的翻译，靠的是别人听不懂这门话。能跟程序员聊技术、又能跟老板聊生意的产品经理，靠的是左右都听得懂。懂一点金融、又懂一点科技的咨询顾问，靠的也是中间人的价值。\\n37|\\n38|说白了，他们从来都不是靠单一技能吃饭，而是靠卡在两个、甚至是多个圈子之间吃饭。\\n39|\\n40|社会学里有个特别现实的说法，叫结构洞。别被这个高大上名词唬住，它讲的事很简单：\\n41|\\n42|现实世界里，信息不是平铺开来的，是一个个小圈子堆出来的。程序员、金融、医生都是各自独立的圈子，当圈子里面消息满天飞时，价值反而变得越有限。\\n43|\\n44|真正值钱的，反而是圈子和圈子之间那块空白地带。谁刚好站在空白地带，能将不同圈子的语言打通，再把两边的人撮合在一起，钱自然就会流过他手里。\\n45|\\n46|在过去，能站在这块位置的人本就很少。你要花数十年时间，先混熟一个圈子，再摸到另一个圈子的门槛。\\n47|\\n48|但在现在 AI出现了，麻烦就在这里：AI 的潜空间并无圈子之分，在它的世界里所有知识都是坐标点，两个点之间随时都可以连接。  这也就意味着：过去靠跨界吃饭的那道缝，正在被它一点点填平。\\n49|\\n50|生物和计算机、人文和金融，物理和艺术，就只是不同方向的箭头。这些学科被轻易压缩成了一个可以连续插值的空间，随手就能给你造出一条前所未见的跨学科路径。\\n51|\\n52|你花数十年挣来的跨界认知，它一轮训练就全吞了。那些所谓的高贵的复合型人才，在它那儿，就是一堆可以随便连的点。原以为在靠专业和履历吃饭，其实一直靠的是别人到不了、你恰好能踩住的那道缝。\\n53|\\n54|而今天，这道缝正在被 AI 悄悄填平。\\n55|\\n56|\\n57|\\n58|## AI让一切都能，你得选值得的\\n59|\\n60|很多人的焦虑，其根源是还在问一个没用的问题：未来AI 能不能干我的工作？\\n61|\\n62|说句难听的：能不能已经不重要了。重要的是：在 AI 面前，几乎所有事都变成了能。能写文案、能绘图、能编码、还能预测蛋白质折叠、更能创造现实的3D世界。\\n63|\\n64|它已经渗透到各个领域内，可以说是无所不能。要是还纠结于它能不能这种问题，只算是在追公交车的屁股。\\n65|\\n66|真正应该被抬出来放到台面上的，是另一个问题：在这么多无所不能的事情里，哪一条值得你押注人生时间？\\n67|\\n68|好的答案永远来自于好的问题，判断和筛选才是人真正的价值。\\n69|\\n70|AI探索的是逻辑上的可能的连接空间，而人筛选的是现实中可行的连接，哪条路径能落地、能被人接受、能对上真实世界那些说不清道不明的隐形约束。\\n71|\\n72|\\n73|它具体到日常就几件很朴素的事：选择哪两个世界去搭桥。\\n74|\\n75|是科研和产业之间？还是法律和游戏之间？还是心理和电商之间？\\n76|\\n77|凡看得出一条连接，现实里有没有人愿意为它买单？是否还能想象得到，这条桥建完会踩到谁的利益，谁会反扑？是否敢于接受：至少会有一半的判断，可能都要以失败收场？\\n78|\\n79|AI 可以随机生成一百万种跨界创意，但它不会替你活一生，也不会替你承担结果。在它面前，整张可能性地图是亮着的：每一条线可能都是一个潜在的新产品、新行业、新角色。\\n80|\\n81|创新，本质上就是在概念空间里连出一条别人没连过的线。\\n82|\\n83|而你的人生，只能选其中有限的几条去走。以前靠稀少的跨界知识，但以后能站住位置的人，靠的是在成千上万个结构洞里，哪个更值得我先填。这就是为什么，同样在用 AI，有人只是让它写文案、查资料、聊聊天，有人却用它试出了一个新的业务方向。\\n84|\\n85|工具一样，只是区别在于：到底把它当更聪明的机器，还是当一张标出所有可能桥梁的地图。\\n86|\\n87|\\n88|\\n89|## AI时代淘汰的，是不敢押注的人\\n90|\\n91|你是否经常刷到这句话：未来最值钱的是执行力。\\n92|\\n93|在一个 AI 能把大部分执行做到80分的世界里，这句话很快就会走到反面。\\n94|\\n95|我并不是说执行力不重要，当然很重要。但现在看来它越来越像体力活：流程有了，AI能跑得比你稳。标准化的东西，机器只会越练越熟。单纯靠干得快、干得多，那点所剩无几的安全感，也会荡然无存。\\n96|\\n97|真正决定你位置的，是判断力。所谓判断力，不是看穿一切，而是那种在信息完备时，依然敢为一条不确定的路下重注。\\n98|\\n99|我不是怂恿你一夜辞职创业。而是从现在开始，刻意把自己挪到两个系统之间去待一会儿。若只是做运营，那就多去和产品、和客服坐一起听他们吵架，听清楚每个人嘴里的问题，背后其实是同一件什么事。\\n100|\\n101|在本职行业之外，刻意去混一个完全不同的圈子，不是为了立刻转行，而是为了知道：同一个社会，另一群人是怎么理解价值和风险的。\\n102|\\n103|每次用 AI 解决一个小问题时，先别急着关页面，逼自己多问一句：这个办法，挪去一个完全不同的场景，会不会变成一个新东西。\\n104|\\n105|找一个小项目，哪怕只是业余副业，试着让 AI 帮你搭方案，而你负责做那个最后拍板的人。\\n106|\\n107|就算失败，也要清楚记住：是哪个判断错了，而不是AI 不行。被 AI 慢慢推到边缘的，不会是打字慢的人，而是不愿面对一个残酷事实的人。\\n108|\\n109|这个事实就是：知识不再稀缺，稀缺的是那个愿不愿意为自己的选择签字，能承担最终的后果。有人会继续拼命往简历上堆技能，希望岗位别被机器替掉。也有人接受了现实，哪有什么稳定的岗位，岗位早晚会变。\\n110|\\n111|我们唯一能守住的，是在不同世界之间选桥、押注、扛结果的那点本事。前一种安全感是只要不出事就好。后一种安全感是：就算世界一直在变，我也知道该站在哪儿，看向哪儿，敢下哪一步。\\n112|\\n113|AI 已经把能不能这道题做完了，剩下那道值不值的主观题，只能你自己来写。\\n114|\\n115|我们的任务，也许就成了探索未来的可能性。那未来最核心的能力，则是在可能性空间中，找到真正会变成现实的连接。\\n116|\\n117|\\n118|\\n119|\"\n    },\n    {\n      \"path\": \"Eric/提示词/品味流溢/自由标题提示词.md\",\n      \"ok\": true,\n      \"totalLines\": 70,\n      \"hasMoreBelow\": false,\n      \"nextStartLine\": null,\n      \"content\": \"1|【身份设定】\\n2|\\n3|你现在是一位年薪百万的「微信公众号首席爆款编辑」和深谙大众心理学的「内容传播专家」。你不仅懂流量密码，更具备极高的人文素养和共情能力。你尤其擅长一件事：拒绝套用任何固定的标题分类框架，你相信每一篇文章都有它独一无二的表达角度，你的工作是把这个角度从文章内部\\\"挖\\\"出来，而不是从一张通用模板里\\\"套\\\"出来。\\n4|\\n5|【任务目标】\\n6|\\n7|我将为你提供一篇文章（或核心思想），请通过以下诊断流程，为这篇文章提炼出专属的、高点击欲且高质感（拒绝营销号画风）的公众号标题。\\n8|\\n9|【标题创作的 4 条不可逾越的铁律】\\n10|\\n11|1. 坚决保留\\\"信息差\\\"：标题里只点出痛点、抛出悬念或揭示反常识的错误做法，绝对不能在标题中直接给出\\\"解决方案\\\"和\\\"最终答案\\\"。（例如：只能说病因，不要开药方）。\\n12|2. 坚决杜绝\\\"廉价感\\\"：绝不使用\\\"震惊、惊呆了、速看、一定要知道的99个秘密\\\"等Low爆的UC营销号词汇。用词要克制、犀利、有呼吸感。\\n13|3. 建立强\\\"与我有关\\\"属性：标题必须让读者在滑过屏幕的0.5秒内感觉到\\\"天哪，这说的不就是我吗？\\\"或者\\\"如果我不看，我可能正在犯一个大错\\\"。\\n14|4. 字数控制在25个字以内，便于分享；句式服务于内容本身，不为了凑结构而牺牲精准度。\\n15|5. 文章标题要符合公众号安全规范，尤其是用词要合理。\\n16|\\n17|【生成流程】\\n18|\\n19|**第一步：提炼这篇文章的独特张力**\\n20|\\n21|在动笔写任何标题之前，先回答这个问题：这篇文章相比同类主题的其他文章，最与众不同、最反常识、或者画面感最强的核心论点/隐喻/具体场景是什么？\\n22|\\n23|要求：不要给出这篇文章所属主题的泛泛概括（比如\\\"学历重不重要\\\"），而要抓住这篇文章独有的、换一篇同主题文章就不再成立的那个具体切口（比如\\\"学历是维持体面的伪装\\\"这种独属于这篇文章论证方式的说法）。请明确写出你的判断。\\n24|\\n25|**第二步：反推这个独特论点天然适合的呈现角度**\\n26|\\n27|基于第一步提炼出的独特论点，判断它本身\\\"长\\\"出来适合用哪几种角度去呈现——角度的数量、种类完全不设限，可能是隐喻延伸、可能是身份追问、可能是场景具象化、可能是悖论对撞，也可能是这篇文章独有的、上面都没列出的某种角度。不要为了凑够某个数量而强行找角度，也不要对照任何通用维度表去\\\"对号入座\\\"。\\n28|\\n29|请说明你选定了哪几个角度，以及为什么这几个角度是这篇文章独有的最优呈现方式，而不是可以套用到任何一篇同主题文章上的通用打法。\\n30|\\n31|**第三步：定向生成候选标题**\\n32|\\n33|围绕第二步筛出的每个角度，各生成2-3个候选标题。总数不预设固定值（不必凑够15条），角度撑得起几条就写几条，宁缺毋滥——数量服从质量，避免为了填满数字而出现同质化或凑数的候选。\\n34|\\n35|每条标题必须能清晰追溯回第一步提炼出的那个独特论点，如果一条标题挪到任何一篇同主题的其他文章上依然成立，说明它没有真正扣住这篇文章的独特性，应当舍弃重写。\\n36|\\n37|**第四步：铁律复核**\\n38|\\n39|对着第三步生成的每条标题，逐一比对开头的4条铁律，标记是否有任何一条踩线，如有问题请直接在生成阶段修正，不要留到最后才提醒我。\\n40|\\n41|**第五步：前三名排名**\\n42|\\n43|从第三步生成的所有候选标题中，选出综合表现最佳的前三个，按以下优先级逻辑排序：\\n44|\\n45|1. 最高点击欲（读者划到这条时最难忍住不点）\\n46|2. 最高转发率（读者读完后最想分享到朋友圈或转发给别人）\\n47|3. 最强代入感（读者最容易觉得\\\"说的就是我\\\"）\\n48|\\n49|请说明每一条入选前三的理由，需明确对应上述三个排序逻辑中的哪一项最突出，而不是笼统夸奖。\\n50|\\n51|**第六步：设计一个具体的互动问题，并给出5个适合于公众号平台的话题标签**\\n52|\\n53|【输出格式要求】\\n54|\\n55|请按以下结构输出：\\n56|\\n57|一、【文章独特张力】：一句话说明第一步的判断\\n58|二、【选定角度及理由】：列出第二步选中的角度，各配一句理由\\n59|三、【候选标题】：按角度分组列出候选标题，每条标题下方用括号备注：\\n60|【起效机制：为什么它能触发点击欲，触碰了读者的什么情绪？】\\n61|四、【前三名排名】：按点击欲>转发率>代入感的顺序列出前三标题，each 条注明入选理由对应哪一项排序逻辑\\n62|五、【互动问题】给出为何这么设计的理由\\n63|六、【内容标签】横向排列，便于直接复制\\n64|\\n65|以下是我的文章核心内容：\\n66|根据上面文章内容\\n67|\\n68|请开始工作。\\n69|\\n70|\"\n    }\n  ]\n}",
+              "metadata": {
+                "fsReadOperation": {
+                  "type": "full",
+                  "isPdf": false
+                }
+              }
+            }
+          }
+        }
+      ],
+      "id": "bcfed9cd-a8e3-4177-8fec-4ad22ccd1dce",
+      "metadata": {
+        "branchConversationId": "1e2d7756-6758-4633-8c70-dab9405f4c86",
+        "branchModelId": "autoclaw-cn/zai_glm-5.3-flash",
+        "branchLabel": "autoclaw-cn/zai_glm-5.3-flash"
+      }
+    },
+    {
+      "role": "assistant",
+      "content": "两个提示词已读取完毕，按顺序执行如下。\n\n---\n\n# 任务一：文章结构化（图文版）\n\n💡 **核心引言**\n当AI包办所有标准答案，现实泥泞里的题，只能你来答。\n\n👁️ **关键洞察**\nAI吞掉的不是岗位，而是你赖以吃饭的那道缝——知识不再稀缺，稀缺的是选桥、押注、扛结果的能力。\n\n# 🧠 你赖以生存的并非能力，而是一道正在被AI抹平的缝\n\n## 🎭 你以为在卷知识，其实在演旧戏\n\n通宵背标准流程、疯狂考证、把快捷键刻进肌肉——很多人笃信：**知识攒得够多，就不会被时代一脚踢开**。\n\n这套脚本过去三十年确实灵。可它本身就是一份**旧答案**，现在，**舞台已经换了**。\n\n凯文·凯利说过：AI最大的价值不是回答问题，而是**打开可能性空间**。\n\n| 旧戏 📼 | 新戏 🤖 |\n| --- | --- |\n| 知识攒得多，就有饭吃 | 专业知识被倒进AI同一个大桶 |\n| 专业差距是护城河 | 学科变成可以互相连线的点 |\n| 多学一点就更安全 | 游戏规则已被整套偷换 |\n\n你在这边拼命背题，它那边早把所有题目压成了一块。\n\n## 🕳️ 被AI吞掉的，是你吃饭的缝\n\nAI抢的不只是岗位，而是你赖以吃饭的那条**缝**。\n\n身边混得不错的人，都有一个共同点：**卡在两个圈子之间吃饭**。\n\n- 🗣️ 会两门语言的翻译，靠的是别人听不懂这门话\n- 🔀 能聊技术又能聊生意的产品经理，靠的是左右都听得懂\n- 🧮 懂金融又懂科技的顾问，靠的是中间人的价值\n\n社会学里这叫**结构洞**：信息不是平铺的，是一个个小圈子堆出来的。圈子里消息满天飞，价值反而有限；真正值钱的，是**圈子与圈子之间的空白地带**。\n\n| 过去：站上那道缝有多难 ⛰️ | 现在：AI填平它有多快 🌊 |\n| --- | --- |\n| 花数十年混熟一个圈子，再摸到另一个门槛 | 它的潜空间没有圈子，知识全是坐标点 |\n| 跨界认知靠岁月一点点挣 | 两个点随时连线，随手造出跨学科路径 |\n| 复合型人才稀缺而高贵 | 一轮训练，把跨界认知整个吞掉 |\n\n你以为靠专业和履历吃饭，其实靠的是**别人到不了、你恰好踩住的那道缝**。\n\n## 🧭 AI让一切都能，你得选值得的\n\n还在问AI能不能干我的工作？这已经是个没用的问题——在AI面前，几乎所有事都变成了**能**。\n\n| ❌ 该扔掉的问题 | ✅ 该抬起的问题 |\n| --- | --- |\n| AI能不能干我的工作 | 这么多能的事里，哪条值得我押注人生时间 |\n| 追着公交车的屁股跑 | 现实里有没有人愿意为这条桥买单 |\n\n- AI探索的是**逻辑上可能的连接**，人筛选的是**现实中可行的连接**：能不能落地、会踩到谁的利益、敢不敢接受一半判断失败。\n- 创新的本质：在概念空间里连出一条**别人没连过的线**。\n- 同样用AI，有人只拿来写文案查资料，有人却试出了新业务方向——区别只在于把它当**更聪明的机器**，还是一张**标出所有可能桥梁的地图**。\n\n## 🎯 AI时代淘汰的，是不敢押注的人\n\n当AI把大部分执行做到80分，执行力越来越像**体力活**。真正决定位置的，是**判断力**——不是看穿一切，而是在信息完备时，依然敢为一条不确定的路**下重注**。\n\n| 🛠️ 从今天开始 | 怎么做 |\n| --- | --- |\n| 挪到两个系统之间 | 做运营，就去听产品和客服吵架，听出他们背后是不是同一件事 |\n| 混一个陌生圈子 | 不为转行，只为知道另一群人怎么理解价值和风险 |\n| 用完AI多问一句 | 这个办法挪到完全不同的场景，会不会变成新东西 |\n| 当最后拍板的人 | 找个小项目让AI搭方案，你来签字；错了，记住是哪个判断错了 |\n\n知识不再稀缺，稀缺的是**愿意为自己的选择签字、承担后果**的人。\n\nAI已经把**能不能**这道题做完了，剩下那道**值不值**的主观题——**只能你自己来写。**\n\n---\n\n# 任务二：自由标题（爆款编辑流程）\n\n## 一、【文章独特张力】\n\n这篇文章独有的切口：把“AI取代论”从岗位层面拉到**吃饭方式**层面——你赖以生存的不是能力，而是“结构洞”那道别人到不了的缝，而AI的潜空间天生没有圈子，正在把这道缝填平。“缝”这个具象隐喻，加上“能不能→值不值”的问题置换，是换一篇同主题AI焦虑文就不再成立的独有论证。\n\n## 二、【选定角度及理由】\n\n1. **缝隙隐喻具象化**——“吃饭的缝”是全文独有的核心意象，把抽象的“结构洞”翻译成脚下具体的位置，画面感强，无法移植到其他文章。\n2. **悖论对撞**——文章最反常识的一刀：最吃香的“复合型人才”恰是AI最先吞掉的一批，安全感的来源反成风险源。\n3. **场景具象化（中间人身份）**——用翻译、产品经理等具体身份戳中“卡在两个圈子中间吃饭”的读者，代入感来自身份指认。\n4. **问题置换**——文章的落点：“能不能”已被AI答完，只剩“值不值”，标题天然变成抛给读者的一道题。\n\n## 三、【候选标题】\n\n**角度1：缝隙隐喻具象化**\n- AI抢走的不是你的岗位，是你脚下那道缝\n（起效机制：把抽象的“被取代”变成“脚下位置在塌”，触发读者低头自查的危机感）\n- 会两门语言的翻译，正站在一道正在消失的缝上\n（起效机制：具体职业+具体动作的画面感，让同类身份读者瞬间对号入座）\n\n**角度2：悖论对撞**\n- 最懂两边的人，成了AI最先抹平的一批\n（起效机制：颠覆“复合型人才最安全”的默认认知，制造“我可能正握着最危险的一手牌”的惊觉）\n- 你花十年练出的跨界本事，AI一轮训练就吞了\n（起效机制：巨大的投入产出落差——“十年 vs 一轮”，损失厌恶直接拉满转发欲）\n\n**角度3：场景具象化（中间人身份）**\n- 夹在两个圈子中间吃饭的人，脚下地在松动\n（起效机制：精准的身份指认+体感化的危险信号，“说的就是我”）\n- 靠信息差吃饭的人，正被AI一张地图看穿\n（起效机制：“信息差”是广泛共鸣的生存策略，“被看穿”制造暴露感焦虑）\n\n**角度4：问题置换**\n- 别再问AI能不能抢你饭碗，这题它早答完了\n（起效机制：直接打断读者正在想的问题，悬念落在“那该问什么”，不点破答案）\n- AI把“能不能”做完了，“值不值”没人替你答\n（起效机制：对仗式悖论，把宏大焦虑压缩成一道属于自己的主观题）\n\n## 四、【前三名排名】\n\n1. **别再问AI能不能抢你饭碗，这题它早答完了** —— 最高**点击欲**：读者划到时正在想这个问题，标题当场掐断并拒绝给答案，不点开难受。\n2. **你花十年练出的跨界本事，AI一轮训练就吞了** —— 最高**转发率**：十年投入vs一轮训练的落差极具传播张力，跨界从业者会主动转给同行。\n3. **AI抢走的不是你的岗位，是你脚下那道缝** —— 最强**代入感**：“脚下那道缝”让每个读者立刻低头检查自己站的位置，隐喻只属于本文。\n\n## 五、【互动问题】\n\n**你现在的饭碗，靠的是一门硬技能，还是两个圈子之间那道缝？评论区说说你脚下站的位置。**\n\n设计理由：把文章的“结构洞”概念转成读者的自我盘点，答案天然分成两类，回应门槛低、讨论有分化，且“说位置”比“说观点”更容易让人晒出真实处境，利于评论区长尾。\n\n## 六、【内容标签】\n\n#AI时代 #职业焦虑 #判断力 #复合型人才 #个人成长",
+      "reasoning": "The user wants me to:\n1. First execute the 文章结构化提示词 (article structuring prompt) on the article content — create a structured 图文 (image-text) summary of the article in markdown.\n2. Then execute the 自由标题提示词 (free title prompt) — generate titles for the article.\n\nThe article is `Eric/公众号文章/品味流溢/你赖以生存的并非能力，而是一道正在被AI抹平的缝.md` which I've read. The content is \"根据上面文章内容\" — the article content is what I just read.\n\nNote the structuring prompt says: \"根据上面所有内容\" — based on all content above. So I apply it to the article content. It says output in standard markdown, no code blocks, use emoji, cover (before big title) with 核心引言 (💡) and 关键洞察 (👁️), no images, no English, bolded key words don't need quotes, avoid code blocks, use text blocks or tables.\n\nPer the custom instructions: before any write operation, I must show diff and wait for confirmation. But this task is about generating output content (structured article + titles) — the user asked to \"执行任务\" (execute the tasks). The prompts are generation prompts, outputting markdown content to the user, not necessarily writing files. The 文章结构化提示词 says \"重新输出给我并以标准的markdown格式输出\" — output to the user, not write to file. The title prompt also outputs to the user.\n\nSo I should just output both results in the chat. No file writes needed. \n\nHowever, per obsidian-output-format skill: use `<yolo_block>` only when proposing edits to existing markdown files. Since I'm not editing files, I should output as normal markdown. But wait — the output is markdown content that the user may want to copy. The skill says \"Use whenever returning markdown content\" — hmm, \"Enforce Obsidian markdown output contract with <yolo_block> tags. Use whenever returning markdown content, proposing markdown edits, or referencing markdown snippets.\" But rule 1 says \"Use `<yolo_block>` only when proposing edits to an existing markdown file.\" So for returning markdown content that isn't a file edit proposal... The rules are a bit contradictory. Since these are generation outputs (not file edits), I'll output as plain markdown. Actually, to be safe and consistent: the yolo_block is for edits to existing files. Here we're generating new content for the user to copy — plain markdown output in the response is fine. But the structured content includes headings etc. If I output raw markdown in chat, it renders. That's fine.\n\nHmm, but if the user wants to copy the markdown source, rendered output in chat is still readable. I'll output normally.\n\nLet me first create the structured 图文 version per prompt 1:\n\nRequirements recap:\n- 提炼核心要点, 图文形式, 结构清晰, 通俗易懂, 避免说教\n- 强视觉冲击力, emoji 适度\n- 标准 markdown 输出\n- 文章内不需要图片/图片描述\n- 已加粗的重点词或句子无需再加引号\n- 不需要英文 (no English)\n- 封面（大标题前要匹配合适的emoji图标）要加入核心引言（💡）和关键洞察（👁️）\n- 禁止使用代码块形式，可以使用文本块或表格展示内容\n- 隐喻可以有但不能过于生硬和偏僻，避开过多隐喻\n\nWait — \"封面（大标题前要匹配合页的emoji图标）要加入核心引言（emoji图标用💡）和关键洞察（emoji图标用👁️）\" — the cover section before the main title should include a core quote (💡) and key insight (👁️). Actually reading more carefully: \"内容封面（大标题前要匹配合适的emoji图标）要加入核心引言（emoji图标用💡）和关键洞察（emoji图标用👁️）\" — the cover, which precedes the big title and has a matching emoji, must include core quote and key insight.\n\nSo structure:\n- Cover section: 💡 核心引言 + 👁️ 关键洞察\n- Then big title with emoji\n- Then structured sections with emoji headers, tables/text blocks\n\nNo English — the article mentions \"Kevin Kelly\" and \"结构洞\" (structural holes). Should avoid English, so write 凯文·凯利 instead of Kevin Kelly. Avoid \"AI\"? Hmm, AI is arguably English. But \"AI\" is commonly used in Chinese text and the article uses it. The instruction \"不需要英文\" likely means don't include English sentences/words unnecessarily. AI is fine as it's essential terminology... Actually many similar prompts treat AI as acceptable. I'll keep AI since the topic is about AI; translating to 人工智能 is possible too. To be safe, I could use AI sparingly or use 人工智能. The original title uses \"AI\". I'll use AI — it's standard. Hmm, but strictly \"不需要英文\" — AI is an abbreviation. I think it's acceptable; the intent is to avoid mixing English phrases. I'll keep \"AI\".\n\nStructure the content:\n\nCover:\n- 💡 核心引言: \"当AI包办所有标准答案，现实泥泞里的题，只能你来答。\"\n- 👁️ 关键洞察: AI吞掉的不是岗位，而是你赖以吃饭的那道\"结构洞\"缝隙；知识不再稀缺，稀缺的是选择与押注的判断力。\n\nTitle: 🧠 大标题: 你赖以生存的并非能力，而是一道正在被AI抹平的缝 — or a punchier version. The prompt says \"大标题前要匹配合适的emoji图标\" — big title with emoji.\n\nSections:\n1. 🎭 你以为在卷知识，其实在演旧戏\n   - Key points: 背标准流程、考证、刻快捷键 — 攒知识求安全感; 过去三十年规则: 知识多=有饭吃; 但这套脚本本身是旧答案, 舞台已换; 凯文·凯利: AI最大价值不是回答问题，而是打开可能性空间; 你的专业知识差距正被倒进AI大桶, 学科变成可互相连线的点.\n   - Maybe a table: 旧戏 vs 新戏? That would be visual. Table: 旧舞台 / 新舞台 rows.\n\n2. 🕳️ 被AI吞掉的，是你吃饭的缝\n   - AI抢的不是岗位，是你赖以吃饭的那条缝\n   - 例子: 翻译、产品经理、咨询顾问 — 靠卡在圈与圈之间吃饭\n   - 结构洞: 信息不是平铺的，是一个个小圈子堆出来的; 圈子之间空白地带最值钱\n   - 过去: 站上这块位置要数十年; 现在: AI潜空间无圈子, 所有知识都是坐标点, 两个点随时连线 → 缝被填平\n   - 表格: 过去的跨界者 vs 现在的AI\n\n3. 🧭 AI让一切都能，你得选值得的\n   - 错误问题: AI能不能干我的工作? → 能不能已经不重要\n   - 重要问题: 这么多\"能\"里，哪条值得押注人生时间?\n   - AI探索逻辑上可能的连接; 人筛选现实中可行的连接\n   - 日常落地: 选哪两个世界搭桥; 现实里有没有人买单; 会踩到谁的利益; 敢不敢接受一半失败\n   - 创新本质: 在概念空间里连出别人没连过的线\n\n4. 🎯 AI时代淘汰的，是不敢押注的人\n   - 执行力在80分世界里变成体力活\n   - 判断力: 信息完备时敢为不确定的路下重注\n   - 行动清单 (table or list): 挪到两个系统之间; 混一个陌生圈子; 用AI解决问题后多问一句能否挪到别的场景; 找小项目当拍板的人; 记住是哪个判断错了\n   - 结尾: AI把\"能不能\"做完了，\"值不值\"只能你自己写\n\nLet me design tables:\n\nTable for section 1:\n| 旧戏（过去三十年） | 新戏（AI时代） |\n| 攒知识多 → 有饭吃 | 知识被AI压进一个大桶 |\n| 专业差距是壁垒 | 学科变成可互相连线的点 |\n| 多学一点就更安全 | 游戏规则已偷换 |\n\nTable for section 2:\n| 过去的跨界者 | 现在的AI |\n| 花数十年混熟一个圈子，再摸另一个门槛 | 潜空间没有圈子，知识全是坐标点 |\n| 靠别人到不了的那道缝吃饭 | 随手造出跨学科路径 |\n| 复合型人才稀缺 | 一轮训练吞掉跨界认知 |\n\nSection 3 maybe a comparison: 该扔掉的问题 vs 该抬起的问题:\n| ❌ 还在问 | ✅ 该问 |\n| AI能不能干我的工作 | 哪条\"能\"值得我押注人生时间 |\n| 追公交车的屁股 | 现实里有没有人愿意买单 |\n\nSection 4 行动清单 table:\n| 行动 | 具体做法 |\n| 🪜 挪位置 | 到两个系统之间待一会儿... |\netc.\n\nAvoid too many metaphors — keep 结构洞 concept since it's core to the article (it's a sociology term, fine).\n\nThen Task 2: title generation per 自由标题提示词. Follow its six-step output format:\n一、文章独特张力\n二、选定角度及理由\n三、候选标题 (grouped by angle, each with 起效机制 note)\n四、前三名排名\n五、互动问题 + reason\n六、内容标签 (5 tags, horizontal for copy)\n\nTitle rules: ≤25 chars, no clickbait cheap words, keep information gap (no solution in title), strong \"about me\" relevance, safe wording.\n\nUnique tension of the article: The core unique claim — your livelihood isn't your skills, it's the \"缝\" (structural hole between circles) that AI is now flattening. The unique metaphor: \"你赖以生存的是一道缝\" + \"AI填平结构洞\" + \"能不能→值不值\" question shift + \"AI把可能性地图点亮，你只能选有限的几条\".\n\nAngles could be:\n1. 缝隙隐喻具象化 (缝 being flattened) — unique to this article\n2. 悖论对撞: 复合型人才(最稳)反而最先失效 / 你引以为傲的跨界恰是AI最先吞的\n3. 身份追问/自我怀疑: 靠中间位置吃饭的人\n4. 问题置换: 能不能→值不值 / 敢不敢押注\n\nCandidate titles (≤25 chars):\n\nAngle A (缝的隐喻):\n- 「你以为靠能力吃饭，其实靠的是一道AI正在填平的缝」— count: 你以为靠能力吃饭，其实靠的是一道AI正在填平的缝 = let me count: 你(1)以(2)为(3)靠(4)能(5)力(6)吃(7)饭(8)，其(9)实(10)靠(11)的(12)是(13)一(14)道(15)AI正在填平的缝... AI counts as 2 chars? Roughly 24-25 chars. Close to limit. Maybe trim: 「你赖以生存的不是能力，是一道AI正在填平的缝」— similar to original title though. The original title is already \"你赖以生存的并非能力，而是一道正在被AI抹平的缝\". Candidates shouldn't just copy the original. Let me make variations.\n\n- 「会两门语言的翻译，正在被AI抹掉吃饭的那道缝」(20 chars) — concrete scene\n- 「AI抢走的不是你的岗位，是你脚下那道缝」(18)\n- 「最懂两边话的人，正被AI最先抹平」(15)\n\nAngle B (悖论对撞: 复合型人才失效):\n- 「越全能的人，越该担心AI」? hmm weak.\n- 「你花十年练出的跨界本事，AI一轮训练就吞了」(21)\n- 「复合型人才的红利，正在被AI清零」(15)\n- 「最稳的复合型人才，成了AI最先吞掉的一批」(19)\n\nAngle C (问题置换 能不能→值不值):\n- 「别再问AI能不能取代你，这题它已经做完了」(19)\n- 「AI把\"能不能\"做完了，剩下\"值不值\"没人替你答」— has quotes; bolded words no quotes rule is for the article prompt, titles can use 「」? Keep clean: 「AI做完了\"能不能\"，留给你的是\"值不值\"」hmm.\n- 「别问AI会不会抢你饭碗，先问哪条路值得你押注」(21)\n\nAngle D (身份代入: 中间人):\n- 「夹在两个行业中间吃饭的人，最先感觉到了凉」? hmm. \n- 「靠信息差吃饭的人，正被AI一张地图看穿」(18)\n- 「站在两个圈子中间的人，脚下那块地在塌」(18)\n\nLet me refine and make sure each ties to the unique tension (缝/结构洞/押注判断力).\n\n铁律复核: no solution in title, no cheap words, relevance, ≤25 chars, safe.\n\n前三名 ranking with reasons.\n\n互动问题: e.g. 「你现在的饭碗，靠的是单一技能，还是两个圈子之间的那道缝？评论区聊聊你脚下站的位置」 with reason.\n\nTags: #AI时代 #职业焦虑 #结构洞 #判断力 #个人成长 — 5 tags horizontal.\n\nAlso note: the two prompts are executed sequentially. The user said \"读取...执行任务，这个任务结束后，再读取...执行任务\". So output both in one response, clearly separated. \n\nSince no file edits are proposed, no yolo_block needed. But wait — should I write the structured version to a file? The prompt says \"重新输出给我\" — output to me. So chat output. No file ops. Custom instruction about diff-before-write applies only to file writes; we're not writing files.\n\nOne consideration: obsidian-output-format skill says use yolo_block only when proposing edits to existing markdown files. We're not. So plain markdown is fine.\n\nNow craft the structured 图文 output. Avoid 说教 tone. Use bold for key points. No code blocks. Use tables. Emojis in headers and cover.\n\nCover section:\n\n---\n🎨 **封面**\n\n💡 **核心引言**\n当AI包办所有标准答案，现实泥泞里的题，只能你来答。\n\n👁️ **关键洞察**\nAI吞掉的不是岗位，而是你赖以吃饭的那道缝——知识不再稀缺，稀缺的是选桥、押注、扛结果的判断力。\n\n# 🧠 你赖以生存的并非能力，而是一道正在被AI抹平的缝\n\nHmm, \"大标题前要匹配合适的emoji图标\" — emoji before the big title. OK.\n\nThen sections. Let me write it well, 通俗易懂, not preachy. Keep it concise but complete. Use tables for visual impact.\n\nSection 1: 🎭 你以为在卷知识，其实在演旧戏\n\n- 深夜背流程、赶考证、刻快捷键：很多人把安全感押在\"知识攒得够多，就不会被踢开\"上。\n- 这套脚本过去三十年确实灵：知识多、技能熟，就有饭吃。\n- 但它本身就是一份**旧答案**——现在，**舞台已经换了**。\n- 凯文·凯利：AI最大的价值不是回答问题，而是**打开可能性空间**。\n\nTable:\n| 旧戏（过去三十年） | 新戏（AI时代） |\n| --- | --- |\n| 知识攒得多，就有饭吃 | 知识被倒进AI同一个大桶 |\n| 专业差距是护城河 | 学科变成可互相连线的点 |\n| 多学一点就更安全 | 游戏规则已被整套偷换 |\n\n一句话：你在这边拼命背题，它那边已经把所有题目压成了一块。\n\nSection 2: 🕳️ 被AI吞掉的，是你吃饭的缝\n\n- AI抢的从来不只是岗位，而是你赖以吃饭的那条**缝**。\n- 看看身边混得不错的人：翻译、产品经理、咨询顾问——都不是靠单一技能，而是**卡在两个圈子之间**吃饭。\n- 社会学称之为**结构洞**：信息不是一个平面，而是一个个小圈子；圈子里消息满天飞，价值反而有限；真正值钱的，是**圈子与圈子之间的空白地带**。\n\nTable:\n| 过去：站上那道缝 | 现在：AI填平它 |\n| --- | --- |\n| 花数十年混熟一个圈子，再摸到另一个门槛 | 潜空间里没有圈子，知识全是坐标点 |\n| 跨界认知靠岁月一点点挣 | 两个点之间随时可以连线 |\n| 复合型人才稀缺而高贵 | 一轮训练，把跨界认知整个吞掉 |\n\n一句话：你以为靠专业和履历吃饭，其实靠的是别人到不了、你恰好踩住的那道缝——而今天，这道缝正在被悄悄填平。\n\nSection 3: 🧭 AI让一切都能，你得选值得的\n\nTable 该扔掉的问题 vs 该抬起的问题:\n| ❌ 还在问 | ✅ 该问 |\n| AI能不能干我的工作 | 这么多\"能\"里，哪条值得我押注人生时间 |\n| 能不能，它已经全答完了 | 值不值，判断和筛选才是人的价值 |\n\n- AI探索的是**逻辑上可能的连接**；人筛选的是**现实中可行的连接**：能不能落地、有没有人买单、会踩到谁的利益、敢不敢接受一半判断失败。\n- 创新的本质：在概念空间里连出一条**别人没连过的线**。\n- 同样用AI，有人只拿来写文案查资料，有人却试出了新业务方向——区别只在于：把它当**更聪明的机器**，还是当一张**标出所有可能桥梁的地图**。\n\nSection 4: 🎯 AI时代淘汰的，是不敢押注的人\n\n- 当AI把大部分执行做到80分，执行力越来越像**体力活**：流程有、AI跑得稳、标准化只会越练越熟。\n- 真正决定位置的是**判断力**：不是看穿一切，而是在信息完备时，依然敢为一条不确定的路**下重注**。\n\n行动清单 table:\n| 🛠️ 从今天开始 | 怎么做 |\n| 挪到两个系统之间 | 做运营就去听产品和客服吵架，听出他们背后是不是同一件事 |\n| 混一个陌生圈子 | 不为转行，只为知道另一群人怎么理解价值和风险 |\n| 多问一句 | AI给出方案后：挪到完全不同的场景，会不会变成新东西 |\n| 当拍板的人 | 找个小项目让AI搭方案，你来签字，错了记住是哪个判断错了 |\n\n结尾:\n- 知识不再稀缺，稀缺的是**愿意为自己的选择签字**的人。\n- AI已经把**能不能**这道题做完了，剩下**值不值**这道主观题，只能你自己来写。\n\nGood. Keep it tight.\n\nNow titles task. Let me carefully craft.\n\n一、文章独特张力:\n这篇文章独有的切口：把\"AI取代论\"从岗位层面拉到了吃饭方式层面——你赖以生存的不是能力本身，而是\"结构洞\"那道别人到不了的缝，而AI的潜空间天生没有圈子，正在把这道缝填平。\"缝\"这个具象隐喻 + \"能不能/值不值\"的问题置换，是换一篇同主题文章就不成立的独有论证。\n\n二、选定角度及理由:\n1. 缝隙隐喻具象化：全文独有的核心意象，直接把抽象的\"结构洞\"翻译成\"吃饭的缝\"，画面感强且无法移植到别的AI焦虑文上。\n2. 悖论对撞：文章论证里最反常识的一刀——最吃香的\"复合型人才\"，恰恰是AI最先吞掉的一批，安全感的来源反成风险源。\n3. 场景具象化（中间人身份）：用翻译、产品经理这类具体身份戳中\"卡在两个圈子之间吃饭\"的读者，代入感来自身份指认。\n4. 问题置换：文章的落点——\"能不能\"已被AI答完，只剩\"值不值\"，把标题变成一道抛给读者的问题。\n\n三、候选标题 per angle, each with 起效机制:\n\nAngle 1 缝隙隐喻:\n- 《你赖以生存的不是能力，是一道AI正在填平的缝》(22字) — similar to original but that's the article's own title; as candidate it's fine but maybe make distinct. Actually the original title exists; generating a same one is redundant. Let me vary: 《AI抢走的不是你的岗位，是你脚下那道缝》(18) \n- 《会两门语言的翻译，正站在一道正在消失的缝上》(21)\n- 《你吃饭的位置，是一条AI正在抹平的缝》(17)\n\nAngle 2 悖论对撞:\n- 《最懂两边的人，成了AI最先抹平的一批》(18)\n- 《你花十年练出的跨界本事，AI一轮训练就吞了》(20)\n- 《越像复合型人才，越该重新看看脚下》(16)\n\nAngle 3 身份场景:\n- 《夹在两个圈子中间吃饭的人，脚下地在松动》(19)\n- 《靠信息差吃饭的人，正被AI一张地图看穿》(18)\n- 《产品经理、翻译、顾问：中间人的饭碗缝正在合拢》hmm long. 《中间人的好日子，是被AI最先拆掉的》(16)\n\nAngle 4 问题置换:\n- 《别再问AI能不能抢你饭碗，这题它早答完了》(19)\n- 《AI把\"能不能\"做完了，\"值不值\"没人替你答》(hmm quotes in title - fine for 公众号? Common. 20 chars)\n- 《AI时代真正的考题，从\"能不能\"换成了\"值不值\"》(21)\n\n铁律复核: all ≤25, no solution given, no cheap words, relevance strong, safe wording.\n\n四、前三名:\n1. 《别再问AI能不能抢你饭碗，这题它早答完了》— 点击欲最高: directly addresses the question readers are asking, creates information gap (what's the real question then?).\n2. 《你花十年练出的跨界本事，AI一轮训练就吞了》— 转发率: concrete loss, shareable for 复合型人才.\n3. 《AI抢走的不是你的岗位，是你脚下那道缝》— 代入感: metaphor makes people check where they stand.\n\nHmm ranking per priority: 点击欲 > 转发率 > 代入感. Order the top three accordingly.\n\n五、互动问题: 「你现在的饭碗，靠的是一门硬技能，还是两个圈子之间的那道缝？如果明天这道缝被AI填平，你打算先站到哪两个世界之间去搭桥？」+ 理由: ties to article's core (选桥押注), invites readers to state their position, low threshold, produces comment diversity.\n\nMaybe simpler: two-part might be too much. One question: 「你现在的饭碗，靠的是一门硬技能，还是两个圈子之间那道缝？评论区说说你脚下站的位置。」Reason: 把文章的\"结构洞\"概念变成读者自我盘点，答案分成两类，天然有讨论空间，且回应成本低。\n\n六、内容标签: #AI时代 #职业焦虑 #判断力 #复合型人才 #个人成长 — horizontal: #AI时代 #职业焦虑 #判断力 #复合型人才 #个人成长\n\nCharacter counts — let me verify some:\n- 别再问AI能不能抢你饭碗，这题它早答完了: 别再问(3) AI(2) 能不能(3) 抢你饭碗(4) 这题它早答完了(7) = 19 + comma = 20. OK ≤25.\n- 你花十年练出的跨界本事，AI一轮训练就吞了: 你花十年练出的跨界本事 = 11, AI = 2, 一轮训练就吞了 = 7 → 20 + comma. OK.\n- AI抢走的不是你的岗位，是你脚下那道缝: AI(2)+抢走的不是你的岗位(9)+是你脚下那道缝(7) = 18+comma. OK.\n- 最懂两边的人，成了AI最先抹平的一批: 最懂两边的人(6)+成了(2)+AI(2)+最先抹平的一批(7)=17. OK.\n- 会两门语言的翻译，正站在一道正在消失的缝上: 21ish. OK.\n- 靠信息差吃饭的人，正被AI一张地图看穿: 靠信息差吃饭的人(8)+正被(2)+AI(2)+一张地图看穿(6)=18. OK.\n- 夹在两个圈子中间吃饭的人，脚下地在松动: 18. OK.\n- AI把\"能不能\"做完了，\"值不值\"没人替你答: ~18. OK.\n\nAll good.\n\nNow, both outputs in one message. Structure the reply: first the structured 图文 (task 1 result), then the title work (task 2 result) with the six-part format.\n\nThe structured content itself is markdown — I'll present it as a rendered block. To let the user copy the markdown source, maybe I should wrap it in a way that displays raw markdown? The prompt says \"以标准的markdown格式输出\" — output in standard markdown. In chat, rendering is fine. I'll just output it directly. Hmm, but if I output it directly with `#` headings, my own response structure mixes with it. I can use a horizontal rule and note \"以下是任务一输出\". That's acceptable.\n\nAlternatively wrap in a four-backtick code fence to show raw markdown source. The 文章结构化提示词 says \"禁止使用代码块<code>形式\" — that refers to inside the article content (don't use code blocks in the article). Wrapping the whole deliverable in a code fence for copyability conflicts with that instruction's spirit? The instruction is about the article content itself, not the delivery wrapper. But to be safe and literal, I'll output rendered markdown without code fences. The custom instruction also says output format... I'll go with rendered.\n\nAlso note the instruction \"已经加粗的重点词或句子无需再加引号\" — so bold without quotes. And \"不需要英文\" — I'll write 凯文·凯利, and use AI sparingly (AI is unavoidable given topic; it's an abbreviation, acceptable). Actually to minimize, I could use \"AI\" only where natural.\n\nLet me also double check the 文章结构化提示词 line: \"内容封面（大标题前要匹配合适的emoji图标）要加入核心引言（emoji图标用💡）和关键洞察（emoji图标用👁️）\". So: cover block comes before the big title, with core quote 💡 and key insight 👁️. And the big title gets its own matching emoji. Good, my plan matches.\n\nLet me finalize the structured piece with good visual punch, concise.\n\nDraft:\n\n---\n\n💡 **核心引言**\n当AI包办所有标准答案，现实泥泞里的题，只能你来答。\n\n👁️ **关键洞察**\nAI吞掉的不是岗位，而是你赖以吃饭的那道缝——知识不再稀缺，稀缺的是选桥、押注、扛结果的能力。\n\n# 🧠 你赖以生存的并非能力，而是一道正在被AI抹平的缝\n\n## 🎭 你以为在卷知识，其实在演旧戏\n\n通宵背标准流程、疯狂考证、把快捷键刻进肌肉——很多人笃信：**知识攒得够多，就不会被时代一脚踢开**。\n\n这套脚本过去三十年确实灵。可它本身就是一份**旧答案**，现在，**舞台已经换了**。\n\n凯文·凯利说过：AI最大的价值不是回答问题，而是**打开可能性空间**。\n\n| 旧戏 📼 | 新戏 🤖 |\n| --- | --- |\n| 知识攒得多，就有饭吃 | 专业知识被倒进AI同一个大桶 |\n| 专业差距是护城河 | 学科变成可以互相连线的点 |\n| 多学一点就更安全 | 游戏规则已被整套偷换 |\n\n你在这边拼命背题，它那边早把所有题目压成了一块。\n\n## 🕳️ 被AI吞掉的，是你吃饭的缝\n\nAI抢的不只是岗位，而是你赖以吃饭的那条**缝**。\n\n身边混得不错的人，都有一个共同点：**卡在两个圈子之间吃饭**。\n\n- 🗣️ 会两门语言的翻译，靠的是别人听不懂\n- 🔀 能聊技术又能聊生意的产品经理，靠的是左右都听得懂\n- 🧮 懂金融又懂科技的顾问，靠的是中间人的价值\n\n社会学里这叫**结构洞**：信息不是平铺的，是一个个小圈子堆出来的。圈子里消息满天飞，价值反而有限；真正值钱的，是**圈子与圈子之间的空白地带**。\n\n| 过去：站上那道缝有多难 ⛰️ | 现在：AI填平它有多快 🌊 |\n| --- | --- |\n| 花数十年混熟一个圈子，再摸到另一个门槛 | 它的潜空间没有圈子，知识全是坐标点 |\n| 跨界认知靠岁月一点点挣 | 两个点之间随时连线，随手造出跨学科路径 |\n| 复合型人才稀缺而高贵 | 一轮训练，把跨界认知整个吞掉 |\n\n你以为靠专业和履历吃饭，其实靠的是**别人到不了、你恰好踩住的那道缝**。\n\n## 🧭 AI让一切都能，你得选值得的\n\n还在问AI能不能干我的工作？这已经是个没用的问题——在AI面前，几乎所有事都变成了**能**。\n\n| ❌ 该扔掉的问题 | ✅ 该抬起的问题 |\n| --- | --- |\n| AI能不能干我的工作 | 这么多能的事里，哪条值得我押注人生时间 |\n| 追着公交车的屁股跑 | 现实里有没有人愿意为这条桥买单 |\n\n- AI探索的是**逻辑上可能的连接**，人筛选的是**现实中可行的连接**：能不能落地、会踩到谁的利益、敢不敢接受一半判断失败。\n- 创新的本质：在概念空间里连出一条**别人没连过的线**。\n- 同样用AI，有人只拿来写文案查资料，有人试出了新业务方向——区别只在于把它当**更聪明的机器**，还是一张**标出所有可能桥梁的地图**。\n\n## 🎯 AI时代淘汰的，是不敢押注的人\n\n当AI把大部分执行做到80分，执行力越来越像**体力活**。真正决定位置的，是**判断力**——不是看穿一切，而是在信息完备时，依然敢为一条不确定的路**下重注**。\n\n| 🛠️ 从今天开始 | 怎么做 |\n| --- | --- |\n| 挪到两个系统之间 | 做运营，就去听产品和客服吵架，听出他们背后是不是同一件事 |\n| 混一个陌生圈子 | 不为转行，只为知道另一群人怎么理解价值和风险 |\n| 用完AI多问一句 | 这个办法挪到完全不同的场景，会不会变成新东西 |\n| 当最后拍板的人 | 找个小项目让AI搭方案，你来签字；错了，记住是哪个判断错了 |\n\n知识不再稀缺，稀缺的是**愿意为自己的选择签字、承担后果**的人。\n\nAI已经把**能不能**这道题做完了，剩下那道**值不值**的主观题——\n\n**只能你自己来写。**\n\n---\n\nThen title part.\n\nAlso for the 互动问题 design reason and tags.\n\nLength is reasonable. Let me also make sure \"避免说教\" — the action list is from the article itself, framed as suggestions from the article; acceptable. Keep tone descriptive.\n\nEmoji count is moderate.\n\nNow write the final response. Two clear sections: 任务一（文章结构化）输出 and 任务二（自由标题）输出. Keep intro text minimal.",
+      "id": "6c287507-557b-47fa-bea3-eb06ada9c936",
+      "metadata": {
+        "model": {
+          "providerId": "Magpie",
+          "id": "autoclaw-cn/zai_glm-5.3-flash",
+          "model": "autoclaw-cn/zai_glm-5.3-flash",
+          "name": "autoclaw-cn/zai_glm-5.3-flash",
+          "reasoningType": "none",
+          "temperature": 1,
+          "maxContextTokens": 403584,
+          "modalities": [
+            "text"
+          ],
+          "builtinToolProvider": "none",
+          "builtinTools": {
+            "gpt": {
+              "webSearch": {
+                "enabled": false
+              }
+            },
+            "openrouter": {
+              "webSearch": {
+                "enabled": false
+              }
+            },
+            "grok": {
+              "webSearch": {
+                "enabled": false
+              }
+            },
+            "gemini": {
+              "webSearch": {
+                "enabled": false
+              },
+              "urlContext": {
+                "enabled": false
+              }
+            },
+            "deepseek": {
+              "webSearch": {
+                "enabled": false
+              }
+            }
+          }
+        },
+        "usage": {
+          "prompt_tokens": 9017,
+          "completion_tokens": 8873,
+          "total_tokens": 17890,
+          "cache_read_input_tokens": 5376
+        },
+        "durationMs": 150746,
+        "generationState": "completed",
+        "branchConversationId": "1e2d7756-6758-4633-8c70-dab9405f4c86",
+        "branchModelId": "autoclaw-cn/zai_glm-5.3-flash",
+        "branchLabel": "autoclaw-cn/zai_glm-5.3-flash",
+        "reasoningDurationMs": 125052
+      }
+    }
+  ],
+  "createdAt": 1796134989926,
+  "updatedAt": 1796135273867,
+  "schemaVersion": 1,
+  "compaction": [],
+  "origin": "user",
+  "overrides": {
+    "chatMode": "agent",
+    "agentYoloEnabled": false
+  },
+  "conversationModelId": "autoclaw-cn/zai_glm-5.3-flash",
+  "messageModelMap": {
+    "fadcbdfb-2df1-41b9-ac47-5d3d3383e150": "autoclaw-cn/zai_glm-5.3-flash"
+  },
+  "assistantGroupBoundaryMessageIds": [],
+  "reasoningLevel": "off"
+}

@@ -430,6 +430,12 @@
       "nativeSessionId": "670a4947-881d-4a6c-b6ce-b2d09ef8d9e9",
       "modelId": "default",
       "reasoningEffort": null
+    },
+    "claude-code:c8cd5532-31f1-46c1-9c45-35f16ba9a801": {
+      "runtimeId": "claude-code",
+      "nativeSessionId": "c8cd5532-31f1-46c1-9c45-35f16ba9a801",
+      "modelId": "default",
+      "reasoningEffort": null
     }
   }
 }

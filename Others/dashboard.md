@@ -173,6 +173,7 @@ Yt-dlp常用下载命令：
 yt-dlp "https://fxtwitter.com/VibePonyAI/status/2073756013484982370?s=20"
 2、如果你想明确指定下载最高质量的视频和音频并合并，可以使用 -f 参数：
 yt-dlp -f 'bestvideo+bestaudio' "https://fxtwitter.com/VibePonyAI/status/2073756013484982370?s=20"
+下载MP3格式音频：yt-dlp -x --audio-format mp3 "视频URL"
 3、指定下载目录：使用 -o 参数可以指定下载路径和文件名：
 yt-dlp -o "~/Downloads/%(title)s.%(ext)s" "视频链接"
 4、查看所有格式：

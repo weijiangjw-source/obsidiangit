@@ -72,6 +72,12 @@ columns:
 
 ## Memo
 
+### ComfyUI虚拟环境激活
+id: card-mw96aga7
+type: generic
+激活虚拟环境：
+source /Users/eric/projects/ComfyUI/venv/bin/activate
+
 ### ffmpeg 使用命令
 id: demo-memo-1
 type: generic
@@ -275,12 +281,6 @@ type: generic
 列出所有服务器：claude mcp list 查看所有已配置的服务器及其状态。
 查看指定服务器：claude mcp get <服务器名> 查看某个服务器的详细信息。
 移除服务器：claude mcp remove <服务器名> 会从配置中移除该服务器。你可以用 -s 参数指定作用域（如 -s project 或 -s user）。
-
-### ComfyUI虚拟环境激活
-id: card-mw96aga7
-type: generic
-激活虚拟环境：
-source /Users/eric/projects/ComfyUI/venv/bin/activate
 
 ### Codex和Claude更新方式
 id: card-mw7d9ogb

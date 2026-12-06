@@ -294,7 +294,7 @@
   "settingsProvider": "claude",
   "lastSelectedChatModel": {
     "providerId": "claude",
-    "model": "sonnet"
+    "model": "haiku"
   },
   "inlineEditModel": null,
   "savedProviderModel": {
@@ -311,6 +311,7 @@
     "opencode": "normal"
   },
   "enableAutoScroll": true,
+  "enableFlavorTexts": true,
   "deferMathRenderingDuringStreaming": true,
   "pluginRenderedFenceLanguages": [],
   "expandFileEditsByDefault": false,
@@ -320,6 +321,7 @@
   "enableDualPane": true,
   "dualPaneSide": "right",
   "restoreTabsOnStartup": true,
+  "allowPluginAPIActions": false,
   "skillsSynced": false,
   "sessionManagerOrganization": "list",
   "sessionManagerSort": "last-updated",

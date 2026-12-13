@@ -36,7 +36,7 @@ columns:
   - name: Memo
     color: "#f59e0b"
     type: sticky
-    height: 280.75
+    height: 434.83203125
   - name: Database
     color: "#6366f1"
     type: folder
@@ -71,6 +71,12 @@ columns:
 ---
 
 ## Memo
+
+### ComfyUI虚拟环境激活
+id: card-mw96aga7
+type: generic
+激活虚拟环境：
+source /Users/eric/projects/ComfyUI/venv/bin/activate
 
 ### ffmpeg 使用命令
 id: demo-memo-1
@@ -167,6 +173,7 @@ Yt-dlp常用下载命令：
 yt-dlp "https://fxtwitter.com/VibePonyAI/status/2073756013484982370?s=20"
 2、如果你想明确指定下载最高质量的视频和音频并合并，可以使用 -f 参数：
 yt-dlp -f 'bestvideo+bestaudio' "https://fxtwitter.com/VibePonyAI/status/2073756013484982370?s=20"
+下载MP3格式音频：yt-dlp -x --audio-format mp3 "视频URL"
 3、指定下载目录：使用 -o 参数可以指定下载路径和文件名：
 yt-dlp -o "~/Downloads/%(title)s.%(ext)s" "视频链接"
 4、查看所有格式：
@@ -235,12 +242,6 @@ id: card-mucmrbcg
 type: generic
 系统内存临时解除限制：
 sudo sysctl iogpu.wired_limit_mb=27648
-
-### ComfyUI虚拟环境激活
-id: card-mw96aga7
-type: generic
-激活虚拟环境：
-source /Users/eric/projects/ComfyUI/venv/bin/activate
 
 ### Claude调用gemini命令
 id: card-mucmsmui

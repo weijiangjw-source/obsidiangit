@@ -36,7 +36,7 @@ columns:
   - name: Memo
     color: "#f59e0b"
     type: sticky
-    height: 280.75
+    height: 434.83203125
   - name: Database
     color: "#6366f1"
     type: folder

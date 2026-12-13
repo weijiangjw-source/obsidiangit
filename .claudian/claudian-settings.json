@@ -74,7 +74,7 @@
       "modelEnvironmentType": "opus",
       "titleModelEnvironmentType": "model",
       "environmentVariables": "ANTHROPIC_BASE_URL=http://127.0.0.1:3425\nANTHROPIC_AUTH_TOKEN=magpie",
-      "environmentHash": "runtime-input:v1:44ea67541f1b8c99b70ca5d49615b7d8d7a71f601ef15d9aff0ee0cd5cef2434",
+      "environmentHash": "runtime-input:v1:6231ba721f3945c4c0da4df698f645ed7810fe4bf94e1c43d409b963ddff09b1",
       "modelAliases": {},
       "visibleModels": [
         "haiku",
@@ -149,7 +149,6 @@
         "workbuddy-ai/deepseek-v4.1-flash",
         "workbuddy/glm-5.3"
       ],
-      "enableUltraEffort": false,
       "responseStyle": "pragmatic",
       "responseVerbosity": "default",
       "reasoningSummary": "concise",
@@ -239,7 +238,6 @@
     "pi": {
       "installationMethodsByHost": {},
       "wslDistroOverridesByHost": {},
-      "cliPath": "",
       "cliPathsByHost": {},
       "enabled": false,
       "environmentHash": "runtime-input:v1:a9e46bd0fa5a8f0179c8d6e79e37d9a1c5b02696134193d352c1258f7dc378ba",
@@ -252,7 +250,6 @@
     "grok": {
       "installationMethodsByHost": {},
       "wslDistroOverridesByHost": {},
-      "cliPath": "",
       "cliPathsByHost": {},
       "enabled": false,
       "environmentHash": "",
@@ -278,7 +275,6 @@
       "wslDistroOverridesByHost": {}
     },
     "antigravity": {
-      "cliPath": "",
       "cliPathsByHost": {},
       "enabled": false,
       "environmentHash": "",
@@ -313,6 +309,7 @@
   "enableAutoScroll": true,
   "enableFlavorTexts": true,
   "deferMathRenderingDuringStreaming": true,
+  "enableWidgets": true,
   "pluginRenderedFenceLanguages": [],
   "expandFileEditsByDefault": false,
   "chatViewPlacement": "right-sidebar",
@@ -326,6 +323,7 @@
   "sessionManagerOrganization": "list",
   "sessionManagerSort": "last-updated",
   "sessionAutoArchiveAfter": "off",
+  "sessionAutoArchiveProjectSessions": false,
   "pinnedLinkedContentPaths": [],
   "hiddenCommands": [],
   "thinkingBudget": "medium",

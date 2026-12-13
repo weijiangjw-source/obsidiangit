@@ -72,6 +72,12 @@ columns:
 
 ## Memo
 
+### ComfyUI虚拟环境激活
+id: card-mw96aga7
+type: generic
+激活虚拟环境：
+source /Users/eric/projects/ComfyUI/venv/bin/activate
+
 ### ffmpeg 使用命令
 id: demo-memo-1
 type: generic
@@ -167,6 +173,7 @@ Yt-dlp常用下载命令：
 yt-dlp "https://fxtwitter.com/VibePonyAI/status/2073756013484982370?s=20"
 2、如果你想明确指定下载最高质量的视频和音频并合并，可以使用 -f 参数：
 yt-dlp -f 'bestvideo+bestaudio' "https://fxtwitter.com/VibePonyAI/status/2073756013484982370?s=20"
+下载MP3格式音频：yt-dlp -x --audio-format mp3 "视频URL"
 3、指定下载目录：使用 -o 参数可以指定下载路径和文件名：
 yt-dlp -o "~/Downloads/%(title)s.%(ext)s" "视频链接"
 4、查看所有格式：
@@ -260,12 +267,6 @@ id: card-mv8el9e6
 type: generic
 总结这个视频的核心要点及具体详细的操作步骤，并对视频中涉及的一些功能进行简要说明具体的用途
 再次核查是否还有遗漏的重要内容点，如果有就说明其核心作用与用途
-
-### ComfyUI虚拟环境激活
-id: card-mw96aga7
-type: generic
-激活虚拟环境：
-source /Users/eric/projects/ComfyUI/venv/bin/activate
 
 ### claude code MCP管理
 id: card-mvaml8zv

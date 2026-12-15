@@ -306,7 +306,7 @@
     "codex": "normal",
     "opencode": "normal"
   },
-  "enableAutoScroll": true,
+  "autoScrollMode": "prompt",
   "enableFlavorTexts": true,
   "deferMathRenderingDuringStreaming": true,
   "enableWidgets": true,
